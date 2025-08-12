@@ -1,0 +1,378 @@
+{
+  "abc123": {
+    "message_count": 4,
+    "platforms": {
+      "whatsapp": 3,
+      "email": 1
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 2,
+      "task": 1
+    },
+    "last_activity": "2025-08-12T22:49:52.196329"
+  },
+  "def456": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 1,
+      "email": 1
+    },
+    "message_types": {
+      "follow_up": 2
+    },
+    "last_activity": "2025-08-12T22:49:52.211593"
+  },
+  "ghi789": {
+    "message_count": 1,
+    "platforms": {
+      "email": 1
+    },
+    "message_types": {
+      "question": 1
+    },
+    "last_activity": "2025-08-12T22:49:52.189724"
+  },
+  "jkl012": {
+    "message_count": 1,
+    "platforms": {
+      "instagram": 1
+    },
+    "message_types": {
+      "meeting": 1
+    },
+    "last_activity": "2025-08-12T22:49:52.234439"
+  },
+  "test_user": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 1,
+      "email": 1
+    },
+    "message_types": {
+      "meeting": 2
+    },
+    "last_activity": "2025-08-12T23:42:34.165996"
+  },
+  "alice_work": {
+    "message_count": 2,
+    "platforms": {
+      "email": 2
+    },
+    "message_types": {
+      "meeting": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.372933"
+  },
+  "bob_manager": {
+    "message_count": 2,
+    "platforms": {
+      "email": 2
+    },
+    "message_types": {
+      "follow_up": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.391749"
+  },
+  "hr_department": {
+    "message_count": 2,
+    "platforms": {
+      "email": 2
+    },
+    "message_types": {
+      "reminder": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.425920"
+  },
+  "tech_support": {
+    "message_count": 2,
+    "platforms": {
+      "email": 2
+    },
+    "message_types": {
+      "inform": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.458521"
+  },
+  "sarah_friend": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 2
+    },
+    "message_types": {
+      "meeting": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.491908"
+  },
+  "mike_colleague": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 2
+    },
+    "message_types": {
+      "request": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.520263"
+  },
+  "mom_family": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 2
+    },
+    "message_types": {
+      "reminder": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.540477"
+  },
+  "john_project": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 2
+    },
+    "message_types": {
+      "question": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.558783"
+  },
+  "lisa_friend": {
+    "message_count": 2,
+    "platforms": {
+      "whatsapp": 2
+    },
+    "message_types": {
+      "inform": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.585202"
+  },
+  "fashion_influencer": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 2
+    },
+    "message_types": {
+      "question": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.605339"
+  },
+  "travel_blogger": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 2
+    },
+    "message_types": {
+      "request": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.624589"
+  },
+  "food_photographer": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 2
+    },
+    "message_types": {
+      "inform": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.655784"
+  },
+  "fitness_trainer": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 2
+    },
+    "message_types": {
+      "reminder": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.673658"
+  },
+  "dev_team": {
+    "message_count": 2,
+    "platforms": {
+      "slack": 2
+    },
+    "message_types": {
+      "inform": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.691991"
+  },
+  "product_manager": {
+    "message_count": 2,
+    "platforms": {
+      "slack": 2
+    },
+    "message_types": {
+      "meeting": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.721150"
+  },
+  "executive_team": {
+    "message_count": 2,
+    "platforms": {
+      "teams": 2
+    },
+    "message_types": {
+      "request": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.752607"
+  },
+  "hr_manager": {
+    "message_count": 2,
+    "platforms": {
+      "teams": 2
+    },
+    "message_types": {
+      "reminder": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.775576"
+  },
+  "gaming_friend": {
+    "message_count": 2,
+    "platforms": {
+      "discord": 2
+    },
+    "message_types": {
+      "meeting": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.796869"
+  },
+  "moderator": {
+    "message_count": 2,
+    "platforms": {
+      "discord": 2
+    },
+    "message_types": {
+      "inform": 2
+    },
+    "last_activity": "2025-08-12T23:24:30.820945"
+  },
+  "test_user_1": {
+    "message_count": 18,
+    "platforms": {
+      "email": 9,
+      "whatsapp": 6,
+      "instagram": 3
+    },
+    "message_types": {
+      "meeting": 8,
+      "reminder": 7,
+      "task": 2
+    },
+    "last_activity": "2025-08-12T23:43:41.105763"
+  },
+  "test_user_2": {
+    "message_count": 7,
+    "platforms": {
+      "whatsapp": 1,
+      "email": 3,
+      "instagram": 3
+    },
+    "message_types": {
+      "reminder": 1,
+      "follow_up": 3,
+      "meeting": 3
+    },
+    "last_activity": "2025-08-12T23:43:41.074375"
+  },
+  "test_user_3": {
+    "message_count": 7,
+    "platforms": {
+      "instagram": 4,
+      "whatsapp": 3
+    },
+    "message_types": {
+      "meeting": 1,
+      "task": 3,
+      "follow_up": 3
+    },
+    "last_activity": "2025-08-12T23:43:41.145503"
+  },
+  "test_user_email": {
+    "message_count": 6,
+    "platforms": {
+      "email": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:29.621900"
+  },
+  "test_user_whatsapp": {
+    "message_count": 6,
+    "platforms": {
+      "whatsapp": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:29.721127"
+  },
+  "test_user_instagram": {
+    "message_count": 6,
+    "platforms": {
+      "instagram": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:29.842203"
+  },
+  "test_user_slack": {
+    "message_count": 6,
+    "platforms": {
+      "slack": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:30.019847"
+  },
+  "test_user_teams": {
+    "message_count": 6,
+    "platforms": {
+      "teams": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:30.164150"
+  },
+  "test_user_discord": {
+    "message_count": 6,
+    "platforms": {
+      "discord": 6
+    },
+    "message_types": {
+      "meeting": 1,
+      "reminder": 1,
+      "follow_up": 1,
+      "task": 1,
+      "question": 1,
+      "general": 1
+    },
+    "last_activity": "2025-08-12T23:24:30.305126"
+  }
+}

@@ -1,0 +1,2370 @@
+{
+  "abc123": [
+    {
+      "user_id": "abc123",
+      "task_id": "5dfa8f3c-20eb-4bac-a9ea-f8debf71e7a4",
+      "platform": "whatsapp",
+      "task_summary": "Request for a meeting to finalize slides.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T22:49:52.148794",
+      "status": "completed",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.149195",
+      "original_summary": {
+        "user_id": "abc123",
+        "platform": "whatsapp",
+        "message_text": "Can we meet at 4 pm tomorrow to finalize the slides?",
+        "timestamp": "2025-08-05T12:30:00Z",
+        "summary": "Request for a meeting to finalize slides.",
+        "type": "meeting"
+      },
+      "updated_at": "2025-08-12T22:49:52.247561",
+      "completion_notes": "Meeting completed successfully"
+    },
+    {
+      "user_id": "abc123",
+      "task_id": "227c0097-7834-43d0-9a11-715ebd0ceb8a",
+      "platform": "email",
+      "task_summary": "Reminder to send quarterly report by Friday.",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.156521",
+      "original_summary": {
+        "user_id": "abc123",
+        "platform": "email",
+        "message_text": "Please don't forget to send the quarterly report by Friday. It's urgent!",
+        "timestamp": "2025-08-05T14:15:00Z",
+        "summary": "Reminder to send quarterly report by Friday.",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "abc123",
+      "task_id": "fdb536b6-da79-48a2-b7ff-c3bc45418f8f",
+      "platform": "whatsapp",
+      "task_summary": "Request to create presentation for client meeting.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-19T22:49:52.183283",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.183904",
+      "original_summary": {
+        "user_id": "abc123",
+        "platform": "whatsapp",
+        "message_text": "I need you to create a presentation for the client meeting next week",
+        "timestamp": "2025-08-05T18:20:00Z",
+        "summary": "Request to create presentation for client meeting.",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "abc123",
+      "task_id": "e554ae3f-4f35-4a07-8646-b3096e4f6ddb",
+      "platform": "whatsapp",
+      "task_summary": "Reminder to call client at 3 pm today.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T00:49:52.204332",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.204309",
+      "original_summary": {
+        "user_id": "abc123",
+        "platform": "whatsapp",
+        "message_text": "Don't forget to call the client at 3 pm today",
+        "timestamp": "2025-08-05T10:00:00Z",
+        "summary": "Reminder to call client at 3 pm today.",
+        "type": "reminder"
+      }
+    }
+  ],
+  "def456": [
+    {
+      "user_id": "def456",
+      "task_id": "bc60085a-fe4c-4bcf-b548-8e2b975d45fd",
+      "platform": "instagram",
+      "task_summary": "Inquiry about project status and updates.",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.163373",
+      "original_summary": {
+        "user_id": "def456",
+        "platform": "instagram",
+        "message_text": "Hey! How's the project going? Any updates?",
+        "timestamp": "2025-08-05T16:45:00Z",
+        "summary": "Inquiry about project status and updates.",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "def456",
+      "task_id": "a45def99-6122-4876-b6ae-9058788081a6",
+      "platform": "email",
+      "task_summary": "Request to follow up on proposal.",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.214246",
+      "original_summary": {
+        "user_id": "def456",
+        "platform": "email",
+        "message_text": "Can you follow up on the proposal we sent last week?",
+        "timestamp": "2025-08-05T11:45:00Z",
+        "summary": "Request to follow up on proposal.",
+        "type": "follow_up"
+      }
+    }
+  ],
+  "ghi789": [
+    {
+      "user_id": "ghi789",
+      "task_id": "3e23235f-1107-4002-9fc6-da461522b09d",
+      "platform": "email",
+      "task_summary": "Question about team sync timing.",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.191205",
+      "original_summary": {
+        "user_id": "ghi789",
+        "platform": "email",
+        "message_text": "What time is the team sync today?",
+        "timestamp": "2025-08-05T09:30:00Z",
+        "summary": "Question about team sync timing.",
+        "type": "question"
+      }
+    }
+  ],
+  "jkl012": [
+    {
+      "user_id": "jkl012",
+      "task_id": "102bbac8-5305-46a7-93c6-70bbad9f90e5",
+      "platform": "instagram",
+      "task_summary": "Positive feedback and request for next review scheduling.",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.236083",
+      "original_summary": {
+        "user_id": "jkl012",
+        "platform": "instagram",
+        "message_text": "Great work on the presentation! When can we schedule the next review?",
+        "timestamp": "2025-08-05T15:20:00Z",
+        "summary": "Positive feedback and request for next review scheduling.",
+        "type": "meeting"
+      }
+    }
+  ],
+  "test_user": [
+    {
+      "user_id": "test_user",
+      "task_id": "2dff8e50-ce02-495e-b106-76695c9cca8b",
+      "platform": "whatsapp",
+      "task_summary": "Meeting request for project review at 2:30 pm tomorrow.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T22:49:52.456000",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:49:52.456553",
+      "original_summary": {
+        "user_id": "test_user",
+        "platform": "whatsapp",
+        "message_text": "Let's meet at 2:30 pm tomorrow for the project review",
+        "timestamp": "2025-08-05T10:00:00Z",
+        "summary": "Meeting request for project review at 2:30 pm tomorrow.",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user",
+      "task_id": "a9c757c6-8342-4c29-8448-b9c83a7d6ad4",
+      "platform": "email",
+      "task_summary": "Meeting scheduled for tomorrow",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:42:34.168954",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:34.169139",
+      "original_summary": {
+        "user_id": "test_user",
+        "platform": "email",
+        "message_text": "Meeting tomorrow at 4 PM",
+        "timestamp": "2025-08-12T12:00:00Z",
+        "summary": "Meeting scheduled for tomorrow",
+        "type": "meeting"
+      }
+    }
+  ],
+  "alice_work": [
+    {
+      "user_id": "alice_work",
+      "task_id": "13b8d49d-aff8-4a45-a1ae-5e8a20230e30",
+      "platform": "email",
+      "task_summary": "Urgent request for quarterly budget review by Friday",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.740412",
+      "original_summary": {
+        "user_id": "alice_work",
+        "platform": "email",
+        "message_text": "Hi team, please review the quarterly budget proposal attached. Need feedback by Friday for the board meeting. This is urgent as the board meeting is scheduled for Monday.",
+        "timestamp": "2025-08-07T09:00:00Z",
+        "summary": "Urgent request for quarterly budget review by Friday",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "alice_work",
+      "task_id": "4f1ef37a-4365-4d69-8dbc-2438990c296d",
+      "platform": "email",
+      "task_summary": "Urgent request for quarterly budget review by Friday",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.375262",
+      "original_summary": {
+        "user_id": "alice_work",
+        "platform": "email",
+        "message_text": "Hi team, please review the quarterly budget proposal attached. Need feedback by Friday for the board meeting. This is urgent as the board meeting is scheduled for Monday.",
+        "timestamp": "2025-08-07T09:00:00Z",
+        "summary": "Urgent request for quarterly budget review by Friday",
+        "type": "meeting"
+      }
+    }
+  ],
+  "bob_manager": [
+    {
+      "user_id": "bob_manager",
+      "task_id": "ee1ff891-f953-46bf-9f96-adfcee9ea3a8",
+      "platform": "email",
+      "task_summary": "Follow-up request for Q3 project milestone updates",
+      "task_type": "follow_up",
+      "scheduled_for": "2025-08-13T23:24:28.758008",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.758282",
+      "original_summary": {
+        "user_id": "bob_manager",
+        "platform": "email",
+        "message_text": "Subject: Project Status Update - Q3 Milestones\n\nDear team,\n\nI hope this email finds you well. I wanted to follow up on the Q3 project milestones we discussed last week. Could you please provide an update on the following items:\n\n1. Database migration progress\n2. API integration status\n3. User acceptance testing results\n\nPlease send your updates by end of day tomorrow. This is important for our stakeholder presentation on Thursday.\n\nBest regards,\nBob",
+        "timestamp": "2025-08-07T10:30:00Z",
+        "summary": "Follow-up request for Q3 project milestone updates",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "bob_manager",
+      "task_id": "cce82b9c-c9b6-4494-8c46-8842bdf5f990",
+      "platform": "email",
+      "task_summary": "Follow-up request for Q3 project milestone updates",
+      "task_type": "follow_up",
+      "scheduled_for": "2025-08-13T23:24:30.403088",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.403481",
+      "original_summary": {
+        "user_id": "bob_manager",
+        "platform": "email",
+        "message_text": "Subject: Project Status Update - Q3 Milestones\n\nDear team,\n\nI hope this email finds you well. I wanted to follow up on the Q3 project milestones we discussed last week. Could you please provide an update on the following items:\n\n1. Database migration progress\n2. API integration status\n3. User acceptance testing results\n\nPlease send your updates by end of day tomorrow. This is important for our stakeholder presentation on Thursday.\n\nBest regards,\nBob",
+        "timestamp": "2025-08-07T10:30:00Z",
+        "summary": "Follow-up request for Q3 project milestone updates",
+        "type": "follow_up"
+      }
+    }
+  ],
+  "hr_department": [
+    {
+      "user_id": "hr_department",
+      "task_id": "b150eb88-3cd5-48dd-a3ac-1a80633930bd",
+      "platform": "email",
+      "task_summary": "Reminder for annual performance reviews due August 15th",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.773636",
+      "original_summary": {
+        "user_id": "hr_department",
+        "platform": "email",
+        "message_text": "Reminder: Annual Performance Reviews Due\n\nAll managers,\n\nThis is a friendly reminder that annual performance reviews are due by Friday, August 15th. Please ensure all reviews are completed and submitted through the HR portal.\n\nIf you have any questions, please don't hesitate to reach out.\n\nThank you,\nHR Team",
+        "timestamp": "2025-08-07T11:15:00Z",
+        "summary": "Reminder for annual performance reviews due August 15th",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "hr_department",
+      "task_id": "02472d7c-9d34-4ef2-ab1d-318ed428df4c",
+      "platform": "email",
+      "task_summary": "Reminder for annual performance reviews due August 15th",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.432840",
+      "original_summary": {
+        "user_id": "hr_department",
+        "platform": "email",
+        "message_text": "Reminder: Annual Performance Reviews Due\n\nAll managers,\n\nThis is a friendly reminder that annual performance reviews are due by Friday, August 15th. Please ensure all reviews are completed and submitted through the HR portal.\n\nIf you have any questions, please don't hesitate to reach out.\n\nThank you,\nHR Team",
+        "timestamp": "2025-08-07T11:15:00Z",
+        "summary": "Reminder for annual performance reviews due August 15th",
+        "type": "reminder"
+      }
+    }
+  ],
+  "tech_support": [
+    {
+      "user_id": "tech_support",
+      "task_id": "47275b58-9d8d-4e07-854c-bbffe36d01aa",
+      "platform": "email",
+      "task_summary": "Urgent system maintenance notification for tonight",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.790384",
+      "original_summary": {
+        "user_id": "tech_support",
+        "platform": "email",
+        "message_text": "URGENT: System Maintenance Tonight\n\nAll users,\n\nWe will be performing critical system maintenance tonight from 10 PM to 2 AM EST. During this time, the following services will be unavailable:\n\n- Customer portal\n- API endpoints\n- Database access\n\nPlease plan accordingly and complete any urgent tasks before the maintenance window.\n\nWe apologize for any inconvenience.\n\nIT Support Team",
+        "timestamp": "2025-08-07T14:00:00Z",
+        "summary": "Urgent system maintenance notification for tonight",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "tech_support",
+      "task_id": "d0a785b7-5cea-43a4-be2a-e44fe1c84af4",
+      "platform": "email",
+      "task_summary": "Urgent system maintenance notification for tonight",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.470975",
+      "original_summary": {
+        "user_id": "tech_support",
+        "platform": "email",
+        "message_text": "URGENT: System Maintenance Tonight\n\nAll users,\n\nWe will be performing critical system maintenance tonight from 10 PM to 2 AM EST. During this time, the following services will be unavailable:\n\n- Customer portal\n- API endpoints\n- Database access\n\nPlease plan accordingly and complete any urgent tasks before the maintenance window.\n\nWe apologize for any inconvenience.\n\nIT Support Team",
+        "timestamp": "2025-08-07T14:00:00Z",
+        "summary": "Urgent system maintenance notification for tonight",
+        "type": "inform"
+      }
+    }
+  ],
+  "sarah_friend": [
+    {
+      "user_id": "sarah_friend",
+      "task_id": "a499f2c5-393a-49ac-afcc-02b569d2d151",
+      "platform": "whatsapp",
+      "task_summary": "Party invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.799595",
+      "original_summary": {
+        "user_id": "sarah_friend",
+        "platform": "whatsapp",
+        "message_text": "yo! party tonight at 8pm, u coming? \ud83c\udf89 need headcount for food!",
+        "timestamp": "2025-08-07T15:30:00Z",
+        "summary": "Party invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "sarah_friend",
+      "task_id": "6263b4ac-a156-49f3-bdc2-fe31b454c862",
+      "platform": "whatsapp",
+      "task_summary": "Party invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.502690",
+      "original_summary": {
+        "user_id": "sarah_friend",
+        "platform": "whatsapp",
+        "message_text": "yo! party tonight at 8pm, u coming? \ud83c\udf89 need headcount for food!",
+        "timestamp": "2025-08-07T15:30:00Z",
+        "summary": "Party invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    }
+  ],
+  "mike_colleague": [
+    {
+      "user_id": "mike_colleague",
+      "task_id": "2b4a4006-9ddc-4a66-b747-ac94fdc047cd",
+      "platform": "whatsapp",
+      "task_summary": "Urgent request for photos from yesterday",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.809822",
+      "original_summary": {
+        "user_id": "mike_colleague",
+        "platform": "whatsapp",
+        "message_text": "hey did u send those photos from yesterday? need them for my presentation asap! \ud83d\ude05",
+        "timestamp": "2025-08-07T16:45:00Z",
+        "summary": "Urgent request for photos from yesterday",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "mike_colleague",
+      "task_id": "c1a44895-4dee-43e2-a1a6-98fa7e132d1b",
+      "platform": "whatsapp",
+      "task_summary": "Urgent request for photos from yesterday",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.523441",
+      "original_summary": {
+        "user_id": "mike_colleague",
+        "platform": "whatsapp",
+        "message_text": "hey did u send those photos from yesterday? need them for my presentation asap! \ud83d\ude05",
+        "timestamp": "2025-08-07T16:45:00Z",
+        "summary": "Urgent request for photos from yesterday",
+        "type": "request"
+      }
+    }
+  ],
+  "mom_family": [
+    {
+      "user_id": "mom_family",
+      "task_id": "c3239df4-6095-4452-bdf6-30ae8c04081f",
+      "platform": "whatsapp",
+      "task_summary": "Reminder for family dinner tomorrow at 7pm",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:28.824960",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.825210",
+      "original_summary": {
+        "user_id": "mom_family",
+        "platform": "whatsapp",
+        "message_text": "Hi sweetie! Don't forget about dinner tomorrow night at 7pm. Grandma is making your favorite lasagna! \u2764\ufe0f",
+        "timestamp": "2025-08-07T17:20:00Z",
+        "summary": "Reminder for family dinner tomorrow at 7pm",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "mom_family",
+      "task_id": "cfa77ca3-7cf5-4e23-b134-5115a26a6e11",
+      "platform": "whatsapp",
+      "task_summary": "Reminder for family dinner tomorrow at 7pm",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:30.542421",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.542601",
+      "original_summary": {
+        "user_id": "mom_family",
+        "platform": "whatsapp",
+        "message_text": "Hi sweetie! Don't forget about dinner tomorrow night at 7pm. Grandma is making your favorite lasagna! \u2764\ufe0f",
+        "timestamp": "2025-08-07T17:20:00Z",
+        "summary": "Reminder for family dinner tomorrow at 7pm",
+        "type": "reminder"
+      }
+    }
+  ],
+  "john_project": [
+    {
+      "user_id": "john_project",
+      "task_id": "22d8587b-0174-403b-ae36-113ff657301e",
+      "platform": "whatsapp",
+      "task_summary": "Question about client meeting time tomorrow",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:28.855299",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.856878",
+      "original_summary": {
+        "user_id": "john_project",
+        "platform": "whatsapp",
+        "message_text": "quick question: what time is the client meeting tomorrow?",
+        "timestamp": "2025-08-07T18:10:00Z",
+        "summary": "Question about client meeting time tomorrow",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "john_project",
+      "task_id": "b46a0f6b-b0ca-454b-8115-d3f545a7c717",
+      "platform": "whatsapp",
+      "task_summary": "Question about client meeting time tomorrow",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:30.563932",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.564488",
+      "original_summary": {
+        "user_id": "john_project",
+        "platform": "whatsapp",
+        "message_text": "quick question: what time is the client meeting tomorrow?",
+        "timestamp": "2025-08-07T18:10:00Z",
+        "summary": "Question about client meeting time tomorrow",
+        "type": "question"
+      }
+    }
+  ],
+  "lisa_friend": [
+    {
+      "user_id": "lisa_friend",
+      "task_id": "fa7cdf7a-41a8-4a3e-bfc3-e8cabe5e6654",
+      "platform": "whatsapp",
+      "task_summary": "Update about completing marathon",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.910602",
+      "original_summary": {
+        "user_id": "lisa_friend",
+        "platform": "whatsapp",
+        "message_text": "omg just finished the marathon! \ud83c\udfc3\u200d\u2640\ufe0f so tired but so happy!",
+        "timestamp": "2025-08-07T19:00:00Z",
+        "summary": "Update about completing marathon",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "lisa_friend",
+      "task_id": "84b62cd0-9cf2-4ad6-a4e9-3277ec6a831a",
+      "platform": "whatsapp",
+      "task_summary": "Update about completing marathon",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.588356",
+      "original_summary": {
+        "user_id": "lisa_friend",
+        "platform": "whatsapp",
+        "message_text": "omg just finished the marathon! \ud83c\udfc3\u200d\u2640\ufe0f so tired but so happy!",
+        "timestamp": "2025-08-07T19:00:00Z",
+        "summary": "Update about completing marathon",
+        "type": "inform"
+      }
+    }
+  ],
+  "fashion_influencer": [
+    {
+      "user_id": "fashion_influencer",
+      "task_id": "35b8f12e-355c-4289-9728-cd0211a4a059",
+      "platform": "instagram",
+      "task_summary": "Question about dress location for photoshoot",
+      "task_type": "general",
+      "scheduled_for": "2025-08-19T23:24:28.936906",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.937255",
+      "original_summary": {
+        "user_id": "fashion_influencer",
+        "platform": "instagram",
+        "message_text": "love ur latest post! \ud83d\ude0d where did u get that dress? need it for my photoshoot next week!",
+        "timestamp": "2025-08-07T20:15:00Z",
+        "summary": "Question about dress location for photoshoot",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "fashion_influencer",
+      "task_id": "d488b1b9-146c-4e8b-aa95-b13c57ee943b",
+      "platform": "instagram",
+      "task_summary": "Question about dress location for photoshoot",
+      "task_type": "general",
+      "scheduled_for": "2025-08-19T23:24:30.607778",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.607954",
+      "original_summary": {
+        "user_id": "fashion_influencer",
+        "platform": "instagram",
+        "message_text": "love ur latest post! \ud83d\ude0d where did u get that dress? need it for my photoshoot next week!",
+        "timestamp": "2025-08-07T20:15:00Z",
+        "summary": "Question about dress location for photoshoot",
+        "type": "question"
+      }
+    }
+  ],
+  "travel_blogger": [
+    {
+      "user_id": "travel_blogger",
+      "task_id": "65c30189-bf67-48d8-a50b-6ffb134c4e25",
+      "platform": "instagram",
+      "task_summary": "Request for travel tips for Japan trip",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.955316",
+      "original_summary": {
+        "user_id": "travel_blogger",
+        "platform": "instagram",
+        "message_text": "hey! can u send me those travel tips u mentioned? planning my trip to japan! \u2708\ufe0f",
+        "timestamp": "2025-08-07T21:30:00Z",
+        "summary": "Request for travel tips for Japan trip",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "travel_blogger",
+      "task_id": "42af7f49-cd09-445d-bdc9-e292defb0ee9",
+      "platform": "instagram",
+      "task_summary": "Request for travel tips for Japan trip",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.638825",
+      "original_summary": {
+        "user_id": "travel_blogger",
+        "platform": "instagram",
+        "message_text": "hey! can u send me those travel tips u mentioned? planning my trip to japan! \u2708\ufe0f",
+        "timestamp": "2025-08-07T21:30:00Z",
+        "summary": "Request for travel tips for Japan trip",
+        "type": "request"
+      }
+    }
+  ],
+  "food_photographer": [
+    {
+      "user_id": "food_photographer",
+      "task_id": "8c3073fe-b637-4411-82ea-14ba24f72958",
+      "platform": "instagram",
+      "task_summary": "Positive feedback about recommended restaurant",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.976388",
+      "original_summary": {
+        "user_id": "food_photographer",
+        "platform": "instagram",
+        "message_text": "omg that restaurant u recommended was amazing! \ud83c\udf55 best pizza ever!",
+        "timestamp": "2025-08-07T22:45:00Z",
+        "summary": "Positive feedback about recommended restaurant",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "food_photographer",
+      "task_id": "349a3cbe-dd28-41c7-ac53-4fb05882e1a2",
+      "platform": "instagram",
+      "task_summary": "Positive feedback about recommended restaurant",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.657648",
+      "original_summary": {
+        "user_id": "food_photographer",
+        "platform": "instagram",
+        "message_text": "omg that restaurant u recommended was amazing! \ud83c\udf55 best pizza ever!",
+        "timestamp": "2025-08-07T22:45:00Z",
+        "summary": "Positive feedback about recommended restaurant",
+        "type": "inform"
+      }
+    }
+  ],
+  "fitness_trainer": [
+    {
+      "user_id": "fitness_trainer",
+      "task_id": "14cec68a-bf84-46b8-b85c-698aa59878be",
+      "platform": "instagram",
+      "task_summary": "Reminder for personal training session tomorrow at 6am",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:28.993967",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.994349",
+      "original_summary": {
+        "user_id": "fitness_trainer",
+        "platform": "instagram",
+        "message_text": "reminder: your personal training session is tomorrow at 6am! \ud83d\udcaa don't forget your water bottle!",
+        "timestamp": "2025-08-07T23:00:00Z",
+        "summary": "Reminder for personal training session tomorrow at 6am",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "fitness_trainer",
+      "task_id": "cdbd7384-de5d-46de-8251-0c3865c74c58",
+      "platform": "instagram",
+      "task_summary": "Reminder for personal training session tomorrow at 6am",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:30.675218",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.675350",
+      "original_summary": {
+        "user_id": "fitness_trainer",
+        "platform": "instagram",
+        "message_text": "reminder: your personal training session is tomorrow at 6am! \ud83d\udcaa don't forget your water bottle!",
+        "timestamp": "2025-08-07T23:00:00Z",
+        "summary": "Reminder for personal training session tomorrow at 6am",
+        "type": "reminder"
+      }
+    }
+  ],
+  "dev_team": [
+    {
+      "user_id": "dev_team",
+      "task_id": "5c7c3ef6-9969-4a96-ba43-5db4a06fef04",
+      "platform": "slack",
+      "task_summary": "Urgent issue with login system down",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.009438",
+      "original_summary": {
+        "user_id": "dev_team",
+        "platform": "slack",
+        "message_text": "The login system is down again. Multiple customers are complaining. This is urgent! Need immediate attention.",
+        "timestamp": "2025-08-08T08:00:00Z",
+        "summary": "Urgent issue with login system down",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "dev_team",
+      "task_id": "0861f1aa-47fb-4d1c-8a58-50344660e459",
+      "platform": "slack",
+      "task_summary": "Urgent issue with login system down",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.702707",
+      "original_summary": {
+        "user_id": "dev_team",
+        "platform": "slack",
+        "message_text": "The login system is down again. Multiple customers are complaining. This is urgent! Need immediate attention.",
+        "timestamp": "2025-08-08T08:00:00Z",
+        "summary": "Urgent issue with login system down",
+        "type": "inform"
+      }
+    }
+  ],
+  "product_manager": [
+    {
+      "user_id": "product_manager",
+      "task_id": "5564d00a-abe0-4afb-b457-d56fdb2909cf",
+      "platform": "slack",
+      "task_summary": "Request to schedule standup meeting tomorrow at 10am",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.022970",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.023168",
+      "original_summary": {
+        "user_id": "product_manager",
+        "platform": "slack",
+        "message_text": "Can we schedule a quick standup for tomorrow at 10 AM? Need to discuss the sprint planning.",
+        "timestamp": "2025-08-08T09:15:00Z",
+        "summary": "Request to schedule standup meeting tomorrow at 10am",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "product_manager",
+      "task_id": "283091c6-5d91-40fc-843f-88eac3983583",
+      "platform": "slack",
+      "task_summary": "Request to schedule standup meeting tomorrow at 10am",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:30.723644",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.723848",
+      "original_summary": {
+        "user_id": "product_manager",
+        "platform": "slack",
+        "message_text": "Can we schedule a quick standup for tomorrow at 10 AM? Need to discuss the sprint planning.",
+        "timestamp": "2025-08-08T09:15:00Z",
+        "summary": "Request to schedule standup meeting tomorrow at 10am",
+        "type": "meeting"
+      }
+    }
+  ],
+  "executive_team": [
+    {
+      "user_id": "executive_team",
+      "task_id": "e8a8add3-c7cd-4e5c-9100-5b0b94bd7d65",
+      "platform": "teams",
+      "task_summary": "Request to prepare quarterly presentation for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.038103",
+      "original_summary": {
+        "user_id": "executive_team",
+        "platform": "teams",
+        "message_text": "Please prepare the quarterly presentation for the board meeting next Tuesday. This is a priority item.",
+        "timestamp": "2025-08-08T10:30:00Z",
+        "summary": "Request to prepare quarterly presentation for board meeting",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "executive_team",
+      "task_id": "8a804374-b36c-4b2a-aaf2-9921e8609945",
+      "platform": "teams",
+      "task_summary": "Request to prepare quarterly presentation for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.756245",
+      "original_summary": {
+        "user_id": "executive_team",
+        "platform": "teams",
+        "message_text": "Please prepare the quarterly presentation for the board meeting next Tuesday. This is a priority item.",
+        "timestamp": "2025-08-08T10:30:00Z",
+        "summary": "Request to prepare quarterly presentation for board meeting",
+        "type": "request"
+      }
+    }
+  ],
+  "hr_manager": [
+    {
+      "user_id": "hr_manager",
+      "task_id": "194705f3-372c-45e5-9928-b41694b169d0",
+      "platform": "teams",
+      "task_summary": "Mandatory security training reminder due Friday",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.056580",
+      "original_summary": {
+        "user_id": "hr_manager",
+        "platform": "teams",
+        "message_text": "Reminder: All employees must complete the new security training by Friday. This is mandatory.",
+        "timestamp": "2025-08-08T11:45:00Z",
+        "summary": "Mandatory security training reminder due Friday",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "hr_manager",
+      "task_id": "608ca288-9e80-4b49-bd45-0110a1c0428b",
+      "platform": "teams",
+      "task_summary": "Mandatory security training reminder due Friday",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.780590",
+      "original_summary": {
+        "user_id": "hr_manager",
+        "platform": "teams",
+        "message_text": "Reminder: All employees must complete the new security training by Friday. This is mandatory.",
+        "timestamp": "2025-08-08T11:45:00Z",
+        "summary": "Mandatory security training reminder due Friday",
+        "type": "reminder"
+      }
+    }
+  ],
+  "gaming_friend": [
+    {
+      "user_id": "gaming_friend",
+      "task_id": "fc22ca75-2b40-4992-baf7-d902fba2067c",
+      "platform": "discord",
+      "task_summary": "Gaming raid invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.074155",
+      "original_summary": {
+        "user_id": "gaming_friend",
+        "platform": "discord",
+        "message_text": "yo! raid tonight at 8pm? need a healer!",
+        "timestamp": "2025-08-08T12:00:00Z",
+        "summary": "Gaming raid invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "gaming_friend",
+      "task_id": "25f8199a-9edd-4625-b68d-04dfc966c0e0",
+      "platform": "discord",
+      "task_summary": "Gaming raid invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.803676",
+      "original_summary": {
+        "user_id": "gaming_friend",
+        "platform": "discord",
+        "message_text": "yo! raid tonight at 8pm? need a healer!",
+        "timestamp": "2025-08-08T12:00:00Z",
+        "summary": "Gaming raid invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    }
+  ],
+  "moderator": [
+    {
+      "user_id": "moderator",
+      "task_id": "78352cc1-82ef-4bd8-b705-5e5908f21a99",
+      "platform": "discord",
+      "task_summary": "Server maintenance notification in 30 minutes",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.092662",
+      "original_summary": {
+        "user_id": "moderator",
+        "platform": "discord",
+        "message_text": "server maintenance in 30 minutes. will be down for about 2 hours.",
+        "timestamp": "2025-08-08T13:15:00Z",
+        "summary": "Server maintenance notification in 30 minutes",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "moderator",
+      "task_id": "6f087b60-1c8c-4eea-80a9-f1bd1dd4418c",
+      "platform": "discord",
+      "task_summary": "Server maintenance notification in 30 minutes",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.822726",
+      "original_summary": {
+        "user_id": "moderator",
+        "platform": "discord",
+        "message_text": "server maintenance in 30 minutes. will be down for about 2 hours.",
+        "timestamp": "2025-08-08T13:15:00Z",
+        "summary": "Server maintenance notification in 30 minutes",
+        "type": "inform"
+      }
+    }
+  ],
+  "test_user_1": [
+    {
+      "user_id": "test_user_1",
+      "task_id": "c408d728-e1bd-40c9-b91b-84c8641b0e61",
+      "platform": "email",
+      "task_summary": "Meeting request for tomorrow at 3pm",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.170855",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.171100",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Meeting tomorrow at 3pm to discuss the project",
+        "timestamp": "2025-08-08T14:00:00Z",
+        "summary": "Meeting request for tomorrow at 3pm",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "4f09ff1d-b677-47b9-929e-423e739f1710",
+      "platform": "email",
+      "task_summary": "Request to schedule project review meeting tomorrow 2-4 PM or Thursday morning",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:40:51.696607",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:40:51.696850",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nThanks!",
+        "timestamp": "2025-08-12T22:40:51.683951",
+        "summary": "Request to schedule project review meeting tomorrow 2-4 PM or Thursday morning",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "bace3823-5df7-4969-8445-9f103c7b98cd",
+      "platform": "email",
+      "task_summary": "Urgent reminder to submit quarterly report by Friday 5 PM for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-19T23:42:39.065438",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.065732",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: Urgent: Quarterly Report Due Friday\n\nHi team,\n\nPlease ensure the quarterly report is submitted by Friday 5 PM. This is critical for the board meeting next week.\n\nBest regards,\nManager",
+        "timestamp": "2025-08-12T21:42:39.056018",
+        "summary": "Urgent reminder to submit quarterly report by Friday 5 PM for board meeting",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "349e7c4b-3c8d-4091-bf0f-4918c55d38d0",
+      "platform": "email",
+      "task_summary": "Request to schedule project review meeting tomorrow 2-4 PM or Thursday morning",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:42:39.079606",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.079894",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nThanks!",
+        "timestamp": "2025-08-12T22:42:39.056018",
+        "summary": "Request to schedule project review meeting tomorrow 2-4 PM or Thursday morning",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "fc8b9852-2091-4330-93a8-2af6737cf77d",
+      "platform": "whatsapp",
+      "task_summary": "Reminder to call client at 3 PM today about proposal",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T01:42:39.127424",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.127400",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Hey! Can you call the client at 3 PM today? They're expecting your call about the proposal.",
+        "timestamp": "2025-08-12T23:12:39.056018",
+        "summary": "Reminder to call client at 3 PM today about proposal",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "92eaee7f-8e53-4220-aa5b-5baf5431ecf5",
+      "platform": "whatsapp",
+      "task_summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:42:39.152403",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.153644",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Meeting tomorrow at 4 PM to finalize the presentation slides. Don't forget to bring your laptop!",
+        "timestamp": "2025-08-12T23:27:39.056018",
+        "summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "1620e064-d70f-484b-8087-034e23792b72",
+      "platform": "instagram",
+      "task_summary": "Reminder to post weekly update on social media accounts",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.234438",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "instagram",
+        "message_text": "Don't forget to post the weekly update on our social media accounts!",
+        "timestamp": "2025-08-12T23:22:39.056018",
+        "summary": "Reminder to post weekly update on social media accounts",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "6b892d96-6240-40e8-bdd5-54e882677933",
+      "platform": "email",
+      "task_summary": "Urgent email requiring quarterly report submission by Friday 5 PM for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-19T23:42:46.933537",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:46.934521",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: URGENT: Quarterly Report Due Friday\n\nHi team,\n\nThis is critical - the quarterly report must be submitted by Friday 5 PM. The board meeting is next week and we need this ready.\n\nPlease prioritize this above all other tasks.\n\nBest regards,\nManager",
+        "timestamp": "2025-08-12T22:42:46.928075",
+        "summary": "Urgent email requiring quarterly report submission by Friday 5 PM for board meeting",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "744c663c-bb34-4973-ab81-de0dec22bd03",
+      "platform": "email",
+      "task_summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:42:46.958159",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:46.958403",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nPlease let me know what works best for you.\n\nThanks!",
+        "timestamp": "2025-08-12T23:42:46.928075",
+        "summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "ce7991f7-ed46-4d15-b62f-b6a3f971e0f1",
+      "platform": "whatsapp",
+      "task_summary": "Reminder to call client at 3 PM today about proposal",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T01:42:47.011560",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.011547",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Hey! Can you call the client at 3 PM today? They're expecting your call about the proposal. Don't forget!",
+        "timestamp": "2025-08-12T22:57:46.928075",
+        "summary": "Reminder to call client at 3 PM today about proposal",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "c21ebc5b-3b5f-4ace-87be-725a8f48d214",
+      "platform": "whatsapp",
+      "task_summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:42:47.037282",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.037527",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Meeting tomorrow at 4 PM to finalize the presentation slides. Don't forget to bring your laptop! Room 302.",
+        "timestamp": "2025-08-12T23:12:46.928075",
+        "summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "cd0449e2-61cc-4754-b820-c380ef162929",
+      "platform": "instagram",
+      "task_summary": "Reminder to post weekly update on social media accounts today",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T01:42:47.125293",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.125276",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "instagram",
+        "message_text": "Don't forget to post the weekly update on our social media accounts! It's due today.",
+        "timestamp": "2025-08-12T23:22:46.928075",
+        "summary": "Reminder to post weekly update on social media accounts today",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "8b076357-f3ee-4b14-a039-19150589ef4d",
+      "platform": "email",
+      "task_summary": "Urgent email requiring quarterly report submission by Friday 5 PM for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-19T23:43:40.907870",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:40.908110",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: URGENT: Quarterly Report Due Friday\n\nHi team,\n\nThis is critical - the quarterly report must be submitted by Friday 5 PM. The board meeting is next week and we need this ready.\n\nPlease prioritize this above all other tasks.\n\nBest regards,\nManager",
+        "timestamp": "2025-08-12T22:43:40.903724",
+        "summary": "Urgent email requiring quarterly report submission by Friday 5 PM for board meeting",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "ce2325a3-ada4-4550-9807-b2b2971fa938",
+      "platform": "email",
+      "task_summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:43:40.930326",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:40.932526",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "email",
+        "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nPlease let me know what works best for you.\n\nThanks!",
+        "timestamp": "2025-08-12T23:43:40.903724",
+        "summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "0ade81f6-cef5-4b09-982d-5d0dd963c4de",
+      "platform": "whatsapp",
+      "task_summary": "Reminder to call client at 3 PM today about proposal",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T01:43:40.990907",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:40.990886",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Hey! Can you call the client at 3 PM today? They're expecting your call about the proposal. Don't forget!",
+        "timestamp": "2025-08-12T22:58:40.903724",
+        "summary": "Reminder to call client at 3 PM today about proposal",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "4f39ceca-d99f-4b52-9b87-c602eec14d96",
+      "platform": "whatsapp",
+      "task_summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:43:41.021949",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:41.022150",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "whatsapp",
+        "message_text": "Meeting tomorrow at 4 PM to finalize the presentation slides. Don't forget to bring your laptop! Room 302.",
+        "timestamp": "2025-08-12T23:13:40.903724",
+        "summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_1",
+      "task_id": "2a05ef61-cae1-4193-baad-410bcc974219",
+      "platform": "instagram",
+      "task_summary": "Reminder to post weekly update on social media accounts today",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T01:43:41.109796",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:41.109753",
+      "original_summary": {
+        "user_id": "test_user_1",
+        "platform": "instagram",
+        "message_text": "Don't forget to post the weekly update on our social media accounts! It's due today.",
+        "timestamp": "2025-08-12T23:23:40.903724",
+        "summary": "Reminder to post weekly update on social media accounts today",
+        "type": "reminder"
+      }
+    }
+  ],
+  "test_user_2": [
+    {
+      "user_id": "test_user_2",
+      "task_id": "9861b3b1-adb4-4b0d-b303-e166397ecdaf",
+      "platform": "whatsapp",
+      "task_summary": "Reminder for doctor appointment next Tuesday",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-19T23:24:29.189204",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.189487",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "whatsapp",
+        "message_text": "reminder: doctor appointment next week tuesday at 2pm",
+        "timestamp": "2025-08-08T15:00:00Z",
+        "summary": "Reminder for doctor appointment next Tuesday",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "4a76a6b7-b745-4cb9-bd0b-27cf0e48031b",
+      "platform": "email",
+      "task_summary": "Follow-up on overdue invoice #12345 payment status",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.106612",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "email",
+        "message_text": "Subject: Invoice #12345 Payment Status\n\nHi,\n\nI'm following up on invoice #12345 which was due last week. Could you please confirm when payment will be processed?\n\nRegards,\nAccounts Team",
+        "timestamp": "2025-08-12T23:42:39.056018",
+        "summary": "Follow-up on overdue invoice #12345 payment status",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "8c271a34-ee07-467a-86ad-9db38054a527",
+      "platform": "instagram",
+      "task_summary": "Positive feedback on design and request for next review session",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.218158",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "instagram",
+        "message_text": "Great work on the design! When can we schedule the next review session?",
+        "timestamp": "2025-08-12T22:57:39.056018",
+        "summary": "Positive feedback on design and request for next review session",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "d4be02fb-b343-4f93-9689-3bf7bd354f5f",
+      "platform": "email",
+      "task_summary": "Follow-up on overdue invoice #12345 payment status",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:46.980563",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "email",
+        "message_text": "Subject: Invoice #12345 Payment Status\n\nHi,\n\nI'm following up on invoice #12345 which was due last week. Could you please confirm when payment will be processed?\n\nThis is important for our records.\n\nRegards,\nAccounts Team",
+        "timestamp": "2025-08-13T00:12:46.928075",
+        "summary": "Follow-up on overdue invoice #12345 payment status",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "4d144f83-ed13-4781-954c-f6ab2ec98138",
+      "platform": "instagram",
+      "task_summary": "Positive feedback on design and request for next review session",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.092204",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "instagram",
+        "message_text": "Great work on the design! When can we schedule the next review session? The client loved the concept.",
+        "timestamp": "2025-08-12T22:42:46.928075",
+        "summary": "Positive feedback on design and request for next review session",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "b247dcc9-ac9c-45df-8d0c-df16b5608ed9",
+      "platform": "email",
+      "task_summary": "Follow-up on overdue invoice #12345 payment status",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:40.961768",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "email",
+        "message_text": "Subject: Invoice #12345 Payment Status\n\nHi,\n\nI'm following up on invoice #12345 which was due last week. Could you please confirm when payment will be processed?\n\nThis is important for our records.\n\nRegards,\nAccounts Team",
+        "timestamp": "2025-08-13T00:13:40.903724",
+        "summary": "Follow-up on overdue invoice #12345 payment status",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_2",
+      "task_id": "b0f2339b-bb6f-4836-a739-2869ba021bad",
+      "platform": "instagram",
+      "task_summary": "Positive feedback on design and request for next review session",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:41.077312",
+      "original_summary": {
+        "user_id": "test_user_2",
+        "platform": "instagram",
+        "message_text": "Great work on the design! When can we schedule the next review session? The client loved the concept.",
+        "timestamp": "2025-08-12T22:43:40.903724",
+        "summary": "Positive feedback on design and request for next review session",
+        "type": "meeting"
+      }
+    }
+  ],
+  "test_user_3": [
+    {
+      "user_id": "test_user_3",
+      "task_id": "a9e26806-3db4-41d6-bf9d-79c1c6bb8b59",
+      "platform": "instagram",
+      "task_summary": "Request for coffee meeting this weekend",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.206131",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "instagram",
+        "message_text": "can we meet for coffee this weekend?",
+        "timestamp": "2025-08-08T16:00:00Z",
+        "summary": "Request for coffee meeting this weekend",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "cfa0d618-b488-49af-8258-e727226253a2",
+      "platform": "whatsapp",
+      "task_summary": "Request to create budget spreadsheet for new project by Friday",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.199379",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "whatsapp",
+        "message_text": "I need you to create a budget spreadsheet for the new project. Can you have it ready by Friday?",
+        "timestamp": "2025-08-12T23:42:39.056018",
+        "summary": "Request to create budget spreadsheet for new project by Friday",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "1bd4b267-1e20-45e1-b9c5-221120b6e543",
+      "platform": "instagram",
+      "task_summary": "Inquiry about campaign performance and metrics updates",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:39.305551",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "instagram",
+        "message_text": "How's the campaign going? Any updates on the performance metrics?",
+        "timestamp": "2025-08-12T23:32:39.056018",
+        "summary": "Inquiry about campaign performance and metrics updates",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "f1f2e20f-6df0-4ded-afac-24cf84b483f8",
+      "platform": "whatsapp",
+      "task_summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.063571",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "whatsapp",
+        "message_text": "I need you to create a budget spreadsheet for the new project. Can you have it ready by Friday? It's for the client presentation.",
+        "timestamp": "2025-08-12T23:27:46.928075",
+        "summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "87c016c8-e45b-4d18-9763-7149154bb578",
+      "platform": "instagram",
+      "task_summary": "Inquiry about campaign performance and metrics updates for management report",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:42:47.160689",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "instagram",
+        "message_text": "How's the campaign going? Any updates on the performance metrics? Need to report to management.",
+        "timestamp": "2025-08-12T23:32:46.928075",
+        "summary": "Inquiry about campaign performance and metrics updates for management report",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "86d2810f-0597-43a7-81c5-4c0097a50337",
+      "platform": "whatsapp",
+      "task_summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:41.045802",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "whatsapp",
+        "message_text": "I need you to create a budget spreadsheet for the new project. Can you have it ready by Friday? It's for the client presentation.",
+        "timestamp": "2025-08-12T23:28:40.903724",
+        "summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_3",
+      "task_id": "1a0f084d-79f7-42d7-a3ea-09ac760bd2e1",
+      "platform": "instagram",
+      "task_summary": "Inquiry about campaign performance and metrics updates for management report",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:43:41.155754",
+      "original_summary": {
+        "user_id": "test_user_3",
+        "platform": "instagram",
+        "message_text": "How's the campaign going? Any updates on the performance metrics? Need to report to management.",
+        "timestamp": "2025-08-12T23:33:40.903724",
+        "summary": "Inquiry about campaign performance and metrics updates for management report",
+        "type": "follow_up"
+      }
+    }
+  ],
+  "test_user_email": [
+    {
+      "user_id": "test_user_email",
+      "task_id": "c41aeb82-79f4-4036-bdf2-0c4d7d7af271",
+      "platform": "email",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.486124",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.486844",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:29.474520",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_email",
+      "task_id": "43c7ceba-279c-4b63-a495-17d01c9f213d",
+      "platform": "email",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.506644",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:29.503709",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_email",
+      "task_id": "a8b1b731-f7fa-4cbd-8060-da1b562752de",
+      "platform": "email",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.524131",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:29.520964",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_email",
+      "task_id": "87eba47e-a4ac-4a46-936a-fe8e9b18e8f1",
+      "platform": "email",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:29.541736",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.541932",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:29.539782",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_email",
+      "task_id": "871ae532-e7a7-4b94-9d4b-26e4e5075a3d",
+      "platform": "email",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.560137",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:29.556084",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_email",
+      "task_id": "d218fcfa-9bec-4fae-8b44-8230e03e1aa8",
+      "platform": "email",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.625108",
+      "original_summary": {
+        "user_id": "test_user_email",
+        "platform": "email",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:29.621877",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ],
+  "test_user_whatsapp": [
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "97a2ccda-1caa-4f60-b257-deb37cdfacc9",
+      "platform": "whatsapp",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.643189",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.643334",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:29.641393",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "e022cedc-eab5-46f3-8f04-b0bb7eb11443",
+      "platform": "whatsapp",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.664525",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:29.658482",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "6c83f4f9-6117-4ef8-9b15-8ed22efad8d2",
+      "platform": "whatsapp",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.677470",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:29.675559",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "4977c329-c0d4-4d53-b303-67824c077911",
+      "platform": "whatsapp",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:29.691382",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.691558",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:29.689806",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "4eeb54f8-f6d5-4c18-9b86-036a48d5103b",
+      "platform": "whatsapp",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.707943",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:29.706303",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_whatsapp",
+      "task_id": "d8dcb7a4-7670-4e08-ac0b-ea863e6497df",
+      "platform": "whatsapp",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.723265",
+      "original_summary": {
+        "user_id": "test_user_whatsapp",
+        "platform": "whatsapp",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:29.721099",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ],
+  "test_user_instagram": [
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "2a1ccdf8-8a71-4728-af1a-35492d616777",
+      "platform": "instagram",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.740672",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.740891",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:29.737042",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "6067b0fd-eb21-4cea-98c0-594a0861512f",
+      "platform": "instagram",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.758841",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:29.755436",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "ea081df0-6260-440d-83dd-32bd99cc3459",
+      "platform": "instagram",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.776592",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:29.774109",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "6d128557-6c7d-4682-95ae-73861fb50d5e",
+      "platform": "instagram",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:29.796663",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.797695",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:29.791122",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "f050fbf7-1c4a-46b5-9d3e-9a0d25ea9431",
+      "platform": "instagram",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.824142",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:29.821351",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_instagram",
+      "task_id": "c96dba14-fe54-4311-85a5-9ad18887cf11",
+      "platform": "instagram",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.853645",
+      "original_summary": {
+        "user_id": "test_user_instagram",
+        "platform": "instagram",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:29.842177",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ],
+  "test_user_slack": [
+    {
+      "user_id": "test_user_slack",
+      "task_id": "4a357caf-b4d7-40b5-9f12-da00c4bac1ef",
+      "platform": "slack",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.872379",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.872641",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:29.865483",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_slack",
+      "task_id": "212f7e9b-e224-4ecf-98ac-be6c83fd5750",
+      "platform": "slack",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.909080",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:29.891111",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_slack",
+      "task_id": "733ad7b8-caab-4b96-8881-ecbee3fb0d1b",
+      "platform": "slack",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.939825",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:29.936502",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_slack",
+      "task_id": "1fa4f245-1cca-472d-8e53-d50faa8734f7",
+      "platform": "slack",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:29.959288",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.959538",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:29.956225",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_slack",
+      "task_id": "f7cb1e9e-10aa-4295-b40f-bdf8a3c3af99",
+      "platform": "slack",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.993240",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:29.989805",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_slack",
+      "task_id": "824f9dee-6838-4738-9a71-5f6780b16907",
+      "platform": "slack",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.022769",
+      "original_summary": {
+        "user_id": "test_user_slack",
+        "platform": "slack",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:30.019826",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ],
+  "test_user_teams": [
+    {
+      "user_id": "test_user_teams",
+      "task_id": "a35ea3f8-1249-4a58-b441-a08540a60a9a",
+      "platform": "teams",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:30.042413",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.042602",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:30.039573",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_teams",
+      "task_id": "c0cedc28-ae2e-4446-b963-a8d1799a9056",
+      "platform": "teams",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.073575",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:30.069627",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_teams",
+      "task_id": "e9470d07-ac44-4f24-abef-b73fa6653f55",
+      "platform": "teams",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.098474",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:30.091480",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_teams",
+      "task_id": "d7bc6d47-f3e1-4ea2-9d2d-defb02a809f8",
+      "platform": "teams",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:30.122478",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.122872",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:30.118962",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_teams",
+      "task_id": "1e61e44a-e902-4040-9c90-af64c2dd71b8",
+      "platform": "teams",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.142773",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:30.139280",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_teams",
+      "task_id": "4b9b3ea5-760f-48c4-a1fb-6878ab503b93",
+      "platform": "teams",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.170741",
+      "original_summary": {
+        "user_id": "test_user_teams",
+        "platform": "teams",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:30.164091",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ],
+  "test_user_discord": [
+    {
+      "user_id": "test_user_discord",
+      "task_id": "09170ea3-cd00-415c-a34a-c9cb4c9da3e6",
+      "platform": "discord",
+      "task_summary": "Test meeting message",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:30.188635",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.188899",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "Can we schedule a meeting for tomorrow?",
+        "timestamp": "2025-08-12T23:24:30.186411",
+        "summary": "Test meeting message",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "test_user_discord",
+      "task_id": "1c18e20e-4417-4cff-87a4-13438a6e6d35",
+      "platform": "discord",
+      "task_summary": "Test reminder message",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.208791",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "Don't forget to send the report by Friday",
+        "timestamp": "2025-08-12T23:24:30.206858",
+        "summary": "Test reminder message",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "test_user_discord",
+      "task_id": "57ea0641-bb67-4495-bf03-24894d1b7859",
+      "platform": "discord",
+      "task_summary": "Test follow_up message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.237584",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "Did you get my email from yesterday?",
+        "timestamp": "2025-08-12T23:24:30.227906",
+        "summary": "Test follow_up message",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "test_user_discord",
+      "task_id": "3f641a19-3aa2-4711-a3fa-2ed9c4a023e8",
+      "platform": "discord",
+      "task_summary": "Test task message",
+      "task_type": "task",
+      "scheduled_for": "2025-08-19T23:24:30.259603",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.259814",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "Please complete the project by next week",
+        "timestamp": "2025-08-12T23:24:30.257252",
+        "summary": "Test task message",
+        "type": "task"
+      }
+    },
+    {
+      "user_id": "test_user_discord",
+      "task_id": "389b3576-5b38-45e0-91f3-552d651ee55e",
+      "platform": "discord",
+      "task_summary": "Test question message",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.290501",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "What time is the meeting?",
+        "timestamp": "2025-08-12T23:24:30.287104",
+        "summary": "Test question message",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "test_user_discord",
+      "task_id": "31537322-2bc8-4441-b839-301c14a68820",
+      "platform": "discord",
+      "task_summary": "Test general message",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:30.307542",
+      "original_summary": {
+        "user_id": "test_user_discord",
+        "platform": "discord",
+        "message_text": "Thanks for your help yesterday",
+        "timestamp": "2025-08-12T23:24:30.305105",
+        "summary": "Test general message",
+        "type": "general"
+      }
+    }
+  ]
+}

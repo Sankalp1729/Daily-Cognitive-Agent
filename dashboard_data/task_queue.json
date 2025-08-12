@@ -1,0 +1,232 @@
+{
+  "demo_user": [
+    {
+      "user_id": "demo_user",
+      "task_id": "2f575b90-1ff3-47a5-ab0a-6a98a945c309",
+      "platform": "whatsapp",
+      "task_summary": "Request for a meeting to finalize slides.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:00:38.965309",
+      "status": "completed",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:00:38.965724",
+      "original_summary": {
+        "user_id": "demo_user",
+        "platform": "whatsapp",
+        "message_text": "Can we meet at 4 pm tomorrow to finalize the slides?",
+        "timestamp": "2025-08-12T23:00:38.960447",
+        "summary": "Request for a meeting to finalize slides.",
+        "type": "meeting"
+      },
+      "updated_at": "2025-08-12T23:05:50.535687",
+      "completion_notes": "Completed via dashboard"
+    },
+    {
+      "user_id": "demo_user",
+      "task_id": "13793561-ff9e-4f6a-866c-70c9bfe3121f",
+      "platform": "email",
+      "task_summary": "Reminder to send quarterly report by Friday.",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:00:38.973601",
+      "original_summary": {
+        "user_id": "demo_user",
+        "platform": "email",
+        "message_text": "Please don't forget to send the quarterly report by Friday. It's urgent!",
+        "timestamp": "2025-08-12T23:00:38.960459",
+        "summary": "Reminder to send quarterly report by Friday.",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "demo_user",
+      "task_id": "b7cb73fa-18f6-491c-ac76-5a3b219acb27",
+      "platform": "whatsapp",
+      "task_summary": "Request for a meeting to finalize slides.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:01:05.968907",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:01:05.969436",
+      "original_summary": {
+        "user_id": "demo_user",
+        "platform": "whatsapp",
+        "message_text": "Can we meet at 4 pm tomorrow to finalize the slides?",
+        "timestamp": "2025-08-12T23:01:05.964876",
+        "summary": "Request for a meeting to finalize slides.",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "demo_user",
+      "task_id": "de60acab-cb09-447a-b196-a482191ddc0b",
+      "platform": "email",
+      "task_summary": "Reminder to send quarterly report by Friday.",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:01:05.976725",
+      "original_summary": {
+        "user_id": "demo_user",
+        "platform": "email",
+        "message_text": "Please don't forget to send the quarterly report by Friday. It's urgent!",
+        "timestamp": "2025-08-12T23:01:05.964884",
+        "summary": "Reminder to send quarterly report by Friday.",
+        "type": "reminder"
+      }
+    }
+  ],
+  "demo_user2": [
+    {
+      "user_id": "demo_user2",
+      "task_id": "4ef0cebc-b4bb-4b23-8098-4c020d110814",
+      "platform": "instagram",
+      "task_summary": "Inquiry about project status and updates.",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "completed",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:00:38.978280",
+      "original_summary": {
+        "user_id": "demo_user2",
+        "platform": "instagram",
+        "message_text": "Hey! How's the project going? Any updates?",
+        "timestamp": "2025-08-12T23:00:38.960461",
+        "summary": "Inquiry about project status and updates.",
+        "type": "follow_up"
+      },
+      "updated_at": "2025-08-12T23:00:55.919615",
+      "completion_notes": "Completed via dashboard"
+    },
+    {
+      "user_id": "demo_user2",
+      "task_id": "d0fb6df1-04c9-466f-9b58-a47630072d42",
+      "platform": "instagram",
+      "task_summary": "Inquiry about project status and updates.",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:01:05.981944",
+      "original_summary": {
+        "user_id": "demo_user2",
+        "platform": "instagram",
+        "message_text": "Hey! How's the project going? Any updates?",
+        "timestamp": "2025-08-12T23:01:05.964886",
+        "summary": "Inquiry about project status and updates.",
+        "type": "follow_up"
+      }
+    }
+  ],
+  "user123": [
+    {
+      "user_id": "user123",
+      "task_id": "94008476-9c20-4563-b52e-5fa55da773a0",
+      "platform": "whatsapp",
+      "task_summary": "Reminder message from whatsapp",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:06:26.428932",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "what about you project",
+        "timestamp": "2025-08-12T23:06:26.425011",
+        "summary": "Reminder message from whatsapp",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "user123",
+      "task_id": "8c079a0f-2283-471f-a099-44c007dbe555",
+      "platform": "whatsapp",
+      "task_summary": "Reminder message from whatsapp",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:06:31.126016",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "what about you project",
+        "timestamp": "2025-08-12T23:06:31.109601",
+        "summary": "Reminder message from whatsapp",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "user123",
+      "task_id": "282333e1-2701-4aac-9c74-3655655328b7",
+      "platform": "whatsapp",
+      "task_summary": "Reminder message from whatsapp",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:06:32.657594",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "what about you project",
+        "timestamp": "2025-08-12T23:06:32.646105",
+        "summary": "Reminder message from whatsapp",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "user123",
+      "task_id": "52eb9317-5462-4aa1-9407-deefc819be14",
+      "platform": "whatsapp",
+      "task_summary": "Reminder message from whatsapp",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:06:33.990488",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "what about you project",
+        "timestamp": "2025-08-12T23:06:33.983622",
+        "summary": "Reminder message from whatsapp",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "user123",
+      "task_id": "53bf4246-663a-4210-91f4-d0a14013fcaf",
+      "platform": "whatsapp",
+      "task_summary": "Reminder message from whatsapp",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:06:41.336629",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "what about you project",
+        "timestamp": "2025-08-12T23:06:41.331808",
+        "summary": "Reminder message from whatsapp",
+        "type": "reminder"
+      }
+    }
+  ]
+}

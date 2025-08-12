@@ -1,0 +1,146 @@
+# =============================================================================
+# SmartBrief v3 - Environment Configuration
+# Copy this to .env file and update with your actual values
+# =============================================================================
+
+# ===== EMAIL CONFIGURATION (Gmail) =====
+# Gmail API credentials for real email fetching
+GMAIL_CLIENT_ID=your_gmail_client_id_here
+GMAIL_CLIENT_SECRET=your_gmail_client_secret_here
+GMAIL_REFRESH_TOKEN=your_gmail_refresh_token_here
+
+# Gmail API settings
+GMAIL_API_SCOPES=https://www.googleapis.com/auth/gmail.readonly,https://www.googleapis.com/auth/gmail.modify
+GMAIL_CREDENTIALS_FILE=credentials.json
+GMAIL_TOKEN_FILE=token.json
+
+# Email fetching settings
+EMAIL_FETCH_LIMIT=50
+EMAIL_FETCH_INTERVAL=300
+EMAIL_LABELS=INBOX,IMPORTANT,UNREAD
+EMAIL_EXCLUDE_LABELS=SPAM,TRASH
+
+# ===== EMAIL CONFIGURATION (Outlook/Exchange) =====
+OUTLOOK_CLIENT_ID=your_outlook_client_id_here
+OUTLOOK_CLIENT_SECRET=your_outlook_client_secret_here
+OUTLOOK_TENANT_ID=your_tenant_id_here
+OUTLOOK_USER_EMAIL=your_email@company.com
+
+# ===== EMAIL CONFIGURATION (IMAP) =====
+IMAP_SERVER=imap.gmail.com
+IMAP_PORT=993
+IMAP_USERNAME=your_email@gmail.com
+IMAP_PASSWORD=your_app_password_here
+IMAP_USE_SSL=true
+
+# ===== SYSTEM CONFIGURATION =====
+APP_ENV=development
+DEBUG=true
+LOG_LEVEL=INFO
+DATABASE_URL=sqlite:///smartbrief_v3.db
+DATA_DIR=./data
+LOGS_DIR=./logs
+CACHE_DIR=./cache
+EXPORT_DIR=./exports
+
+# ===== API CONFIGURATION =====
+OPENAI_API_KEY=your_openai_api_key_here
+GOOGLE_CLOUD_API_KEY=your_google_cloud_api_key_here
+AZURE_COGNITIVE_SERVICES_KEY=your_azure_key_here
+
+# ===== SECURITY CONFIGURATION =====
+SECRET_KEY=your_secret_key_here_change_this_in_production
+ENCRYPTION_KEY=your_encryption_key_here
+JWT_SECRET=your_jwt_secret_here
+RATE_LIMIT_REQUESTS=100
+RATE_LIMIT_WINDOW=3600
+
+# ===== NOTIFICATION CONFIGURATION =====
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=your_email@gmail.com
+SMTP_PASSWORD=your_app_password_here
+SMTP_USE_TLS=true
+SLACK_WEBHOOK_URL=your_slack_webhook_url_here
+DISCORD_WEBHOOK_URL=your_discord_webhook_url_here
+
+# ===== INTEGRATION CONFIGURATION =====
+WHATSAPP_API_TOKEN=your_whatsapp_api_token_here
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id_here
+INSTAGRAM_APP_ID=your_instagram_app_id_here
+INSTAGRAM_APP_SECRET=your_instagram_app_secret_here
+INSTAGRAM_ACCESS_TOKEN=your_instagram_access_token_here
+SLACK_BOT_TOKEN=your_slack_bot_token_here
+SLACK_SIGNING_SECRET=your_slack_signing_secret_here
+TEAMS_CLIENT_ID=your_teams_client_id_here
+TEAMS_CLIENT_SECRET=your_teams_client_secret_here
+TEAMS_TENANT_ID=your_teams_tenant_id_here
+DISCORD_BOT_TOKEN=your_discord_bot_token_here
+DISCORD_GUILD_ID=your_discord_guild_id_here
+
+# ===== PERFORMANCE CONFIGURATION =====
+MAX_CONCURRENT_REQUESTS=10
+REQUEST_TIMEOUT=30
+BATCH_SIZE=50
+CACHE_TTL=3600
+MAX_CONTEXT_MESSAGES=10
+MAX_FEEDBACK_ENTRIES=1000
+MAX_TASK_QUEUE_SIZE=500
+
+# ===== MONITORING CONFIGURATION =====
+ENABLE_ANALYTICS=true
+ANALYTICS_PROVIDER=internal
+TRACKING_ID=your_tracking_id_here
+HEALTH_CHECK_INTERVAL=300
+HEALTH_CHECK_TIMEOUT=30
+
+# ===== BACKUP CONFIGURATION =====
+BACKUP_ENABLED=true
+BACKUP_INTERVAL=86400
+BACKUP_RETENTION_DAYS=30
+BACKUP_DIR=./backups
+
+# ===== DEVELOPMENT CONFIGURATION =====
+ENABLE_HOT_RELOAD=true
+ENABLE_DEBUG_TOOLBAR=true
+ENABLE_PROFILING=false
+TEST_MODE=false
+MOCK_EMAILS=true
+MOCK_PLATFORMS=true
+
+# ===== LOGGING CONFIGURATION =====
+LOG_FORMAT=%(asctime)s - %(name)s - %(levelname)s - %(message)s
+LOG_FILE=smartbrief_v3.log
+LOG_MAX_SIZE=10485760
+LOG_BACKUP_COUNT=5
+
+# ===== FEATURE FLAGS =====
+ENABLE_EMAIL_FETCHING=true
+ENABLE_WHATSAPP_INTEGRATION=false
+ENABLE_INSTAGRAM_INTEGRATION=false
+ENABLE_SLACK_INTEGRATION=false
+ENABLE_TEAMS_INTEGRATION=false
+ENABLE_DISCORD_INTEGRATION=false
+ENABLE_FEEDBACK_SYSTEM=true
+ENABLE_CONTEXT_AWARENESS=true
+ENABLE_SCHEDULING=true
+ENABLE_NOTIFICATIONS=true
+
+# ===== ADVANCED CONFIGURATION =====
+ENABLE_ML_ENHANCEMENTS=false
+ENABLE_AUTO_LEARNING=true
+ENABLE_PREDICTIVE_ANALYTICS=false
+ENABLE_SENTIMENT_ANALYSIS=true
+ENABLE_ENTITY_EXTRACTION=true
+CUSTOM_NLP_MODEL_PATH=./models/custom_nlp
+ENABLE_CUSTOM_CLASSIFICATION=false
+ENABLE_CUSTOM_SUMMARIZATION=false
+
+# ===== DEPLOYMENT CONFIGURATION =====
+HOST=0.0.0.0
+PORT=8501
+WORKERS=4
+THREADS=2
+SSL_CERT_FILE=./certs/cert.pem
+SSL_KEY_FILE=./certs/key.pem
+ENABLE_HTTPS=false

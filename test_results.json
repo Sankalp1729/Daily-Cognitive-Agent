@@ -1,0 +1,882 @@
+{
+  "timestamp": "2025-08-12T23:24:30.842771",
+  "smartbrief_results": [
+    {
+      "original": {
+        "user_id": "alice_work",
+        "platform": "email",
+        "message_text": "Hi team, please review the quarterly budget proposal attached. Need feedback by Friday for the board meeting. This is urgent as the board meeting is scheduled for Monday.",
+        "timestamp": "2025-08-07T09:00:00Z",
+        "summary": "Urgent request for quarterly budget review by Friday",
+        "type": "meeting"
+      },
+      "analysis": {
+        "summary": "Inquiry regarding Team, Please Review (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "meeting",
+        "confidence": 0.4,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified meeting message type",
+          "Platform style: formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "bob_manager",
+        "platform": "email",
+        "message_text": "Subject: Project Status Update - Q3 Milestones\n\nDear team,\n\nI hope this email finds you well. I wanted to follow up on the Q3 project milestones we discussed last week. Could you please provide an update on the following items:\n\n1. Database migration progress\n2. API integration status\n3. User acceptance testing results\n\nPlease send your updates by end of day tomorrow. This is important for our stakeholder presentation on Thursday.\n\nBest regards,\nBob",
+        "timestamp": "2025-08-07T10:30:00Z",
+        "summary": "Follow-up request for Q3 project milestone updates",
+        "type": "follow_up"
+      },
+      "analysis": {
+        "summary": "Request for Subject: Project Status (Important)",
+        "intent": "request",
+        "urgency": "medium",
+        "type": "follow_up",
+        "confidence": 0.6000000000000001,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected request intent",
+          "Assessed medium urgency level",
+          "Identified follow_up message type",
+          "Platform style: formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "hr_department",
+        "platform": "email",
+        "message_text": "Reminder: Annual Performance Reviews Due\n\nAll managers,\n\nThis is a friendly reminder that annual performance reviews are due by Friday, August 15th. Please ensure all reviews are completed and submitted through the HR portal.\n\nIf you have any questions, please don't hesitate to reach out.\n\nThank you,\nHR Team",
+        "timestamp": "2025-08-07T11:15:00Z",
+        "summary": "Reminder for annual performance reviews due August 15th",
+        "type": "reminder"
+      },
+      "analysis": {
+        "summary": "Inquiry regarding Reminder: Annual Performance (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "reminder",
+        "confidence": 0.4,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified reminder message type",
+          "Platform style: formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "tech_support",
+        "platform": "email",
+        "message_text": "URGENT: System Maintenance Tonight\n\nAll users,\n\nWe will be performing critical system maintenance tonight from 10 PM to 2 AM EST. During this time, the following services will be unavailable:\n\n- Customer portal\n- API endpoints\n- Database access\n\nPlease plan accordingly and complete any urgent tasks before the maintenance window.\n\nWe apologize for any inconvenience.\n\nIT Support Team",
+        "timestamp": "2025-08-07T14:00:00Z",
+        "summary": "Urgent system maintenance notification for tonight",
+        "type": "inform"
+      },
+      "analysis": {
+        "summary": "Reminder for Urgent: System Maintenance (URGENT)",
+        "intent": "reminder",
+        "urgency": "high",
+        "type": "task",
+        "confidence": 0.4,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected reminder intent",
+          "Assessed high urgency level",
+          "Identified task message type",
+          "Platform style: formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "sarah_friend",
+        "platform": "whatsapp",
+        "message_text": "yo! party tonight at 8pm, u coming? \ud83c\udf89 need headcount for food!",
+        "timestamp": "2025-08-07T15:30:00Z",
+        "summary": "Party invitation for tonight at 8pm",
+        "type": "meeting"
+      },
+      "analysis": {
+        "summary": "Question about Party Tonight 8Pm, (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "question",
+        "confidence": 0.45,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified question message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "mike_colleague",
+        "platform": "whatsapp",
+        "message_text": "hey did u send those photos from yesterday? need them for my presentation asap! \ud83d\ude05",
+        "timestamp": "2025-08-07T16:45:00Z",
+        "summary": "Urgent request for photos from yesterday",
+        "type": "request"
+      },
+      "analysis": {
+        "summary": "Question about Send Photos From (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "question",
+        "confidence": 0.45,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified question message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "mom_family",
+        "platform": "whatsapp",
+        "message_text": "Hi sweetie! Don't forget about dinner tomorrow night at 7pm. Grandma is making your favorite lasagna! \u2764\ufe0f",
+        "timestamp": "2025-08-07T17:20:00Z",
+        "summary": "Reminder for family dinner tomorrow at 7pm",
+        "type": "reminder"
+      },
+      "analysis": {
+        "summary": "Question about Sweetie! Don'T Forget (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "reminder",
+        "confidence": 0.4,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified reminder message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "john_project",
+        "platform": "whatsapp",
+        "message_text": "quick question: what time is the client meeting tomorrow?",
+        "timestamp": "2025-08-07T18:10:00Z",
+        "summary": "Question about client meeting time tomorrow",
+        "type": "question"
+      },
+      "analysis": {
+        "summary": "Question about Quick Question: What (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "meeting",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified meeting message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "lisa_friend",
+        "platform": "whatsapp",
+        "message_text": "omg just finished the marathon! \ud83c\udfc3\u200d\u2640\ufe0f so tired but so happy!",
+        "timestamp": "2025-08-07T19:00:00Z",
+        "summary": "Update about completing marathon",
+        "type": "inform"
+      },
+      "analysis": {
+        "summary": "Info about Just Finished Marathon! (Important)",
+        "intent": "inform",
+        "urgency": "medium",
+        "type": "general",
+        "confidence": 0.35,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected inform intent",
+          "Assessed medium urgency level",
+          "Identified general message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "fashion_influencer",
+        "platform": "instagram",
+        "message_text": "love ur latest post! \ud83d\ude0d where did u get that dress? need it for my photoshoot next week!",
+        "timestamp": "2025-08-07T20:15:00Z",
+        "summary": "Question about dress location for photoshoot",
+        "type": "question"
+      },
+      "analysis": {
+        "summary": "Question about Love Latest Post! (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "question",
+        "confidence": 0.45,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified question message type",
+          "Platform style: very_casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "travel_blogger",
+        "platform": "instagram",
+        "message_text": "hey! can u send me those travel tips u mentioned? planning my trip to japan! \u2708\ufe0f",
+        "timestamp": "2025-08-07T21:30:00Z",
+        "summary": "Request for travel tips for Japan trip",
+        "type": "request"
+      },
+      "analysis": {
+        "summary": "Question about Hey! Send Travel (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "question",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified question message type",
+          "Platform style: very_casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "food_photographer",
+        "platform": "instagram",
+        "message_text": "omg that restaurant u recommended was amazing! \ud83c\udf55 best pizza ever!",
+        "timestamp": "2025-08-07T22:45:00Z",
+        "summary": "Positive feedback about recommended restaurant",
+        "type": "inform"
+      },
+      "analysis": {
+        "summary": "Question about Restaurant Recommended Amazing! (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "question",
+        "confidence": 0.45,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified question message type",
+          "Platform style: very_casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "fitness_trainer",
+        "platform": "instagram",
+        "message_text": "reminder: your personal training session is tomorrow at 6am! \ud83d\udcaa don't forget your water bottle!",
+        "timestamp": "2025-08-07T23:00:00Z",
+        "summary": "Reminder for personal training session tomorrow at 6am",
+        "type": "reminder"
+      },
+      "analysis": {
+        "summary": "Question about Reminder: Your Personal (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "reminder",
+        "confidence": 0.35,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified reminder message type",
+          "Platform style: very_casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "dev_team",
+        "platform": "slack",
+        "message_text": "The login system is down again. Multiple customers are complaining. This is urgent! Need immediate attention.",
+        "timestamp": "2025-08-08T08:00:00Z",
+        "summary": "Urgent issue with login system down",
+        "type": "inform"
+      },
+      "analysis": {
+        "summary": "Question about Login System Down (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "question",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified question message type",
+          "Platform style: semi-formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "product_manager",
+        "platform": "slack",
+        "message_text": "Can we schedule a quick standup for tomorrow at 10 AM? Need to discuss the sprint planning.",
+        "timestamp": "2025-08-08T09:15:00Z",
+        "summary": "Request to schedule standup meeting tomorrow at 10am",
+        "type": "meeting"
+      },
+      "analysis": {
+        "summary": "Meeting request for Schedule Quick Standup (Important)",
+        "intent": "meeting",
+        "urgency": "medium",
+        "type": "meeting",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected meeting intent",
+          "Assessed medium urgency level",
+          "Identified meeting message type",
+          "Platform style: semi-formal"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "executive_team",
+        "platform": "teams",
+        "message_text": "Please prepare the quarterly presentation for the board meeting next Tuesday. This is a priority item.",
+        "timestamp": "2025-08-08T10:30:00Z",
+        "summary": "Request to prepare quarterly presentation for board meeting",
+        "type": "request"
+      },
+      "analysis": {
+        "summary": "Inquiry about Please Prepare Quarterly (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "meeting",
+        "confidence": 0.5,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified meeting message type",
+          "Platform style: professional"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "hr_manager",
+        "platform": "teams",
+        "message_text": "Reminder: All employees must complete the new security training by Friday. This is mandatory.",
+        "timestamp": "2025-08-08T11:45:00Z",
+        "summary": "Mandatory security training reminder due Friday",
+        "type": "reminder"
+      },
+      "analysis": {
+        "summary": "Inquiry about Reminder: Employees Must (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "task",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified task message type",
+          "Platform style: professional"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "gaming_friend",
+        "platform": "discord",
+        "message_text": "yo! raid tonight at 8pm? need a healer!",
+        "timestamp": "2025-08-08T12:00:00Z",
+        "summary": "Gaming raid invitation for tonight at 8pm",
+        "type": "meeting"
+      },
+      "analysis": {
+        "summary": "Question about Raid Tonight 8Pm? (Important)",
+        "intent": "question",
+        "urgency": "medium",
+        "type": "question",
+        "confidence": 0.3,
+        "context_used": false,
+        "platform_optimized": false,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed medium urgency level",
+          "Identified question message type",
+          "Platform style: casual"
+        ]
+      }
+    },
+    {
+      "original": {
+        "user_id": "moderator",
+        "platform": "discord",
+        "message_text": "server maintenance in 30 minutes. will be down for about 2 hours.",
+        "timestamp": "2025-08-08T13:15:00Z",
+        "summary": "Server maintenance notification in 30 minutes",
+        "type": "inform"
+      },
+      "analysis": {
+        "summary": "Question about Server Maintenance Minutes. (URGENT)",
+        "intent": "question",
+        "urgency": "high",
+        "type": "question",
+        "confidence": 0.4,
+        "context_used": false,
+        "platform_optimized": true,
+        "reasoning": [
+          "Detected question intent",
+          "Assessed high urgency level",
+          "Identified question message type",
+          "Platform style: casual"
+        ]
+      }
+    }
+  ],
+  "contextflow_tasks": [
+    {
+      "user_id": "alice_work",
+      "task_id": "13b8d49d-aff8-4a45-a1ae-5e8a20230e30",
+      "platform": "email",
+      "task_summary": "Urgent request for quarterly budget review by Friday",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.740412",
+      "original_summary": {
+        "user_id": "alice_work",
+        "platform": "email",
+        "message_text": "Hi team, please review the quarterly budget proposal attached. Need feedback by Friday for the board meeting. This is urgent as the board meeting is scheduled for Monday.",
+        "timestamp": "2025-08-07T09:00:00Z",
+        "summary": "Urgent request for quarterly budget review by Friday",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "bob_manager",
+      "task_id": "ee1ff891-f953-46bf-9f96-adfcee9ea3a8",
+      "platform": "email",
+      "task_summary": "Follow-up request for Q3 project milestone updates",
+      "task_type": "follow_up",
+      "scheduled_for": "2025-08-13T23:24:28.758008",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.758282",
+      "original_summary": {
+        "user_id": "bob_manager",
+        "platform": "email",
+        "message_text": "Subject: Project Status Update - Q3 Milestones\n\nDear team,\n\nI hope this email finds you well. I wanted to follow up on the Q3 project milestones we discussed last week. Could you please provide an update on the following items:\n\n1. Database migration progress\n2. API integration status\n3. User acceptance testing results\n\nPlease send your updates by end of day tomorrow. This is important for our stakeholder presentation on Thursday.\n\nBest regards,\nBob",
+        "timestamp": "2025-08-07T10:30:00Z",
+        "summary": "Follow-up request for Q3 project milestone updates",
+        "type": "follow_up"
+      }
+    },
+    {
+      "user_id": "hr_department",
+      "task_id": "b150eb88-3cd5-48dd-a3ac-1a80633930bd",
+      "platform": "email",
+      "task_summary": "Reminder for annual performance reviews due August 15th",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.773636",
+      "original_summary": {
+        "user_id": "hr_department",
+        "platform": "email",
+        "message_text": "Reminder: Annual Performance Reviews Due\n\nAll managers,\n\nThis is a friendly reminder that annual performance reviews are due by Friday, August 15th. Please ensure all reviews are completed and submitted through the HR portal.\n\nIf you have any questions, please don't hesitate to reach out.\n\nThank you,\nHR Team",
+        "timestamp": "2025-08-07T11:15:00Z",
+        "summary": "Reminder for annual performance reviews due August 15th",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "tech_support",
+      "task_id": "47275b58-9d8d-4e07-854c-bbffe36d01aa",
+      "platform": "email",
+      "task_summary": "Urgent system maintenance notification for tonight",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.790384",
+      "original_summary": {
+        "user_id": "tech_support",
+        "platform": "email",
+        "message_text": "URGENT: System Maintenance Tonight\n\nAll users,\n\nWe will be performing critical system maintenance tonight from 10 PM to 2 AM EST. During this time, the following services will be unavailable:\n\n- Customer portal\n- API endpoints\n- Database access\n\nPlease plan accordingly and complete any urgent tasks before the maintenance window.\n\nWe apologize for any inconvenience.\n\nIT Support Team",
+        "timestamp": "2025-08-07T14:00:00Z",
+        "summary": "Urgent system maintenance notification for tonight",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "sarah_friend",
+      "task_id": "a499f2c5-393a-49ac-afcc-02b569d2d151",
+      "platform": "whatsapp",
+      "task_summary": "Party invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.799595",
+      "original_summary": {
+        "user_id": "sarah_friend",
+        "platform": "whatsapp",
+        "message_text": "yo! party tonight at 8pm, u coming? \ud83c\udf89 need headcount for food!",
+        "timestamp": "2025-08-07T15:30:00Z",
+        "summary": "Party invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "mike_colleague",
+      "task_id": "2b4a4006-9ddc-4a66-b747-ac94fdc047cd",
+      "platform": "whatsapp",
+      "task_summary": "Urgent request for photos from yesterday",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.809822",
+      "original_summary": {
+        "user_id": "mike_colleague",
+        "platform": "whatsapp",
+        "message_text": "hey did u send those photos from yesterday? need them for my presentation asap! \ud83d\ude05",
+        "timestamp": "2025-08-07T16:45:00Z",
+        "summary": "Urgent request for photos from yesterday",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "mom_family",
+      "task_id": "c3239df4-6095-4452-bdf6-30ae8c04081f",
+      "platform": "whatsapp",
+      "task_summary": "Reminder for family dinner tomorrow at 7pm",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:28.824960",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.825210",
+      "original_summary": {
+        "user_id": "mom_family",
+        "platform": "whatsapp",
+        "message_text": "Hi sweetie! Don't forget about dinner tomorrow night at 7pm. Grandma is making your favorite lasagna! \u2764\ufe0f",
+        "timestamp": "2025-08-07T17:20:00Z",
+        "summary": "Reminder for family dinner tomorrow at 7pm",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "john_project",
+      "task_id": "22d8587b-0174-403b-ae36-113ff657301e",
+      "platform": "whatsapp",
+      "task_summary": "Question about client meeting time tomorrow",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:28.855299",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.856878",
+      "original_summary": {
+        "user_id": "john_project",
+        "platform": "whatsapp",
+        "message_text": "quick question: what time is the client meeting tomorrow?",
+        "timestamp": "2025-08-07T18:10:00Z",
+        "summary": "Question about client meeting time tomorrow",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "lisa_friend",
+      "task_id": "fa7cdf7a-41a8-4a3e-bfc3-e8cabe5e6654",
+      "platform": "whatsapp",
+      "task_summary": "Update about completing marathon",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.910602",
+      "original_summary": {
+        "user_id": "lisa_friend",
+        "platform": "whatsapp",
+        "message_text": "omg just finished the marathon! \ud83c\udfc3\u200d\u2640\ufe0f so tired but so happy!",
+        "timestamp": "2025-08-07T19:00:00Z",
+        "summary": "Update about completing marathon",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "fashion_influencer",
+      "task_id": "35b8f12e-355c-4289-9728-cd0211a4a059",
+      "platform": "instagram",
+      "task_summary": "Question about dress location for photoshoot",
+      "task_type": "general",
+      "scheduled_for": "2025-08-19T23:24:28.936906",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.937255",
+      "original_summary": {
+        "user_id": "fashion_influencer",
+        "platform": "instagram",
+        "message_text": "love ur latest post! \ud83d\ude0d where did u get that dress? need it for my photoshoot next week!",
+        "timestamp": "2025-08-07T20:15:00Z",
+        "summary": "Question about dress location for photoshoot",
+        "type": "question"
+      }
+    },
+    {
+      "user_id": "travel_blogger",
+      "task_id": "65c30189-bf67-48d8-a50b-6ffb134c4e25",
+      "platform": "instagram",
+      "task_summary": "Request for travel tips for Japan trip",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.955316",
+      "original_summary": {
+        "user_id": "travel_blogger",
+        "platform": "instagram",
+        "message_text": "hey! can u send me those travel tips u mentioned? planning my trip to japan! \u2708\ufe0f",
+        "timestamp": "2025-08-07T21:30:00Z",
+        "summary": "Request for travel tips for Japan trip",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "food_photographer",
+      "task_id": "8c3073fe-b637-4411-82ea-14ba24f72958",
+      "platform": "instagram",
+      "task_summary": "Positive feedback about recommended restaurant",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.976388",
+      "original_summary": {
+        "user_id": "food_photographer",
+        "platform": "instagram",
+        "message_text": "omg that restaurant u recommended was amazing! \ud83c\udf55 best pizza ever!",
+        "timestamp": "2025-08-07T22:45:00Z",
+        "summary": "Positive feedback about recommended restaurant",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "fitness_trainer",
+      "task_id": "14cec68a-bf84-46b8-b85c-698aa59878be",
+      "platform": "instagram",
+      "task_summary": "Reminder for personal training session tomorrow at 6am",
+      "task_type": "reminder",
+      "scheduled_for": "2025-08-13T23:24:28.993967",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:28.994349",
+      "original_summary": {
+        "user_id": "fitness_trainer",
+        "platform": "instagram",
+        "message_text": "reminder: your personal training session is tomorrow at 6am! \ud83d\udcaa don't forget your water bottle!",
+        "timestamp": "2025-08-07T23:00:00Z",
+        "summary": "Reminder for personal training session tomorrow at 6am",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "dev_team",
+      "task_id": "5c7c3ef6-9969-4a96-ba43-5db4a06fef04",
+      "platform": "slack",
+      "task_summary": "Urgent issue with login system down",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.009438",
+      "original_summary": {
+        "user_id": "dev_team",
+        "platform": "slack",
+        "message_text": "The login system is down again. Multiple customers are complaining. This is urgent! Need immediate attention.",
+        "timestamp": "2025-08-08T08:00:00Z",
+        "summary": "Urgent issue with login system down",
+        "type": "inform"
+      }
+    },
+    {
+      "user_id": "product_manager",
+      "task_id": "5564d00a-abe0-4afb-b457-d56fdb2909cf",
+      "platform": "slack",
+      "task_summary": "Request to schedule standup meeting tomorrow at 10am",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T23:24:29.022970",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.023168",
+      "original_summary": {
+        "user_id": "product_manager",
+        "platform": "slack",
+        "message_text": "Can we schedule a quick standup for tomorrow at 10 AM? Need to discuss the sprint planning.",
+        "timestamp": "2025-08-08T09:15:00Z",
+        "summary": "Request to schedule standup meeting tomorrow at 10am",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "executive_team",
+      "task_id": "e8a8add3-c7cd-4e5c-9100-5b0b94bd7d65",
+      "platform": "teams",
+      "task_summary": "Request to prepare quarterly presentation for board meeting",
+      "task_type": "meeting",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.038103",
+      "original_summary": {
+        "user_id": "executive_team",
+        "platform": "teams",
+        "message_text": "Please prepare the quarterly presentation for the board meeting next Tuesday. This is a priority item.",
+        "timestamp": "2025-08-08T10:30:00Z",
+        "summary": "Request to prepare quarterly presentation for board meeting",
+        "type": "request"
+      }
+    },
+    {
+      "user_id": "hr_manager",
+      "task_id": "194705f3-372c-45e5-9928-b41694b169d0",
+      "platform": "teams",
+      "task_summary": "Mandatory security training reminder due Friday",
+      "task_type": "reminder",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.056580",
+      "original_summary": {
+        "user_id": "hr_manager",
+        "platform": "teams",
+        "message_text": "Reminder: All employees must complete the new security training by Friday. This is mandatory.",
+        "timestamp": "2025-08-08T11:45:00Z",
+        "summary": "Mandatory security training reminder due Friday",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "gaming_friend",
+      "task_id": "fc22ca75-2b40-4992-baf7-d902fba2067c",
+      "platform": "discord",
+      "task_summary": "Gaming raid invitation for tonight at 8pm",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.074155",
+      "original_summary": {
+        "user_id": "gaming_friend",
+        "platform": "discord",
+        "message_text": "yo! raid tonight at 8pm? need a healer!",
+        "timestamp": "2025-08-08T12:00:00Z",
+        "summary": "Gaming raid invitation for tonight at 8pm",
+        "type": "meeting"
+      }
+    },
+    {
+      "user_id": "moderator",
+      "task_id": "78352cc1-82ef-4bd8-b705-5e5908f21a99",
+      "platform": "discord",
+      "task_summary": "Server maintenance notification in 30 minutes",
+      "task_type": "general",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T23:24:29.092662",
+      "original_summary": {
+        "user_id": "moderator",
+        "platform": "discord",
+        "message_text": "server maintenance in 30 minutes. will be down for about 2 hours.",
+        "timestamp": "2025-08-08T13:15:00Z",
+        "summary": "Server maintenance notification in 30 minutes",
+        "type": "inform"
+      }
+    }
+  ],
+  "summary": {
+    "total_messages_processed": 19,
+    "total_tasks_created": 19,
+    "platforms_tested": [
+      "instagram",
+      "whatsapp",
+      "discord",
+      "teams",
+      "slack",
+      "email"
+    ],
+    "types_tested": [
+      "meeting",
+      "general",
+      "reminder",
+      "question",
+      "follow_up",
+      "task"
+    ]
+  }
+}

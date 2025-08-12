@@ -1,0 +1,24 @@
+{
+  "user123": {
+    "message_count": 2,
+    "platforms": {
+      "email": 1,
+      "whatsapp": 1
+    },
+    "message_types": {
+      "reminder": 1,
+      "meeting": 1
+    },
+    "last_activity": "2025-08-12T22:52:13.291242"
+  },
+  "user456": {
+    "message_count": 1,
+    "platforms": {
+      "instagram": 1
+    },
+    "message_types": {
+      "follow_up": 1
+    },
+    "last_activity": "2025-08-12T22:52:13.301598"
+  }
+}

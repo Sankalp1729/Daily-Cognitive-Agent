@@ -1,0 +1,34 @@
+{
+  "demo_user": {
+    "message_count": 4,
+    "platforms": {
+      "whatsapp": 2,
+      "email": 2
+    },
+    "message_types": {
+      "meeting": 2,
+      "reminder": 2
+    },
+    "last_activity": "2025-08-12T23:01:05.974152"
+  },
+  "demo_user2": {
+    "message_count": 2,
+    "platforms": {
+      "instagram": 2
+    },
+    "message_types": {
+      "follow_up": 2
+    },
+    "last_activity": "2025-08-12T23:01:05.979894"
+  },
+  "user123": {
+    "message_count": 5,
+    "platforms": {
+      "whatsapp": 5
+    },
+    "message_types": {
+      "reminder": 5
+    },
+    "last_activity": "2025-08-12T23:06:41.332780"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "summaries": [
+    {
+      "user_id": "abc123",
+      "platform": "whatsapp",
+      "message_text": "Can we meet at 4 pm tomorrow to finalize the slides?",
+      "timestamp": "2025-08-05T12:30:00Z",
+      "summary": "Request for a meeting to finalize slides.",
+      "type": "meeting"
+    },
+    {
+      "user_id": "abc123",
+      "platform": "email",
+      "message_text": "Please don't forget to send the quarterly report by Friday. It's urgent!",
+      "timestamp": "2025-08-05T14:15:00Z",
+      "summary": "Reminder to send quarterly report by Friday.",
+      "type": "reminder"
+    },
+    {
+      "user_id": "def456",
+      "platform": "instagram",
+      "message_text": "Hey! How's the project going? Any updates?",
+      "timestamp": "2025-08-05T16:45:00Z",
+      "summary": "Inquiry about project status and updates.",
+      "type": "follow_up"
+    },
+    {
+      "user_id": "abc123",
+      "platform": "whatsapp",
+      "message_text": "I need you to create a presentation for the client meeting next week",
+      "timestamp": "2025-08-05T18:20:00Z",
+      "summary": "Request to create presentation for client meeting.",
+      "type": "task"
+    },
+    {
+      "user_id": "ghi789",
+      "platform": "email",
+      "message_text": "What time is the team sync today?",
+      "timestamp": "2025-08-05T09:30:00Z",
+      "summary": "Question about team sync timing.",
+      "type": "question"
+    },
+    {
+      "user_id": "abc123",
+      "platform": "whatsapp",
+      "message_text": "Don't forget to call the client at 3 pm today",
+      "timestamp": "2025-08-05T10:00:00Z",
+      "summary": "Reminder to call client at 3 pm today.",
+      "type": "reminder"
+    },
+    {
+      "user_id": "def456",
+      "platform": "email",
+      "message_text": "Can you follow up on the proposal we sent last week?",
+      "timestamp": "2025-08-05T11:45:00Z",
+      "summary": "Request to follow up on proposal.",
+      "type": "follow_up"
+    },
+    {
+      "user_id": "jkl012",
+      "platform": "instagram",
+      "message_text": "Great work on the presentation! When can we schedule the next review?",
+      "timestamp": "2025-08-05T15:20:00Z",
+      "summary": "Positive feedback and request for next review scheduling.",
+      "type": "meeting"
+    }
+  ]
+}

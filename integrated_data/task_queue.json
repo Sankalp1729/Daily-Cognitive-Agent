@@ -1,0 +1,68 @@
+{
+  "user123": [
+    {
+      "user_id": "user123",
+      "task_id": "f9b468df-fc04-40a3-8643-9aec7ac53b3c",
+      "platform": "email",
+      "task_summary": "Request for urgent project status update due Friday.",
+      "task_type": "follow_up",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:52:13.287138",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "email",
+        "sender": "colleague@company.com",
+        "subject": "Project Update Required",
+        "message_text": "Hi, can you please provide an update on the project status? It's urgent and due by Friday.",
+        "timestamp": "2025-08-05T10:00:00Z",
+        "summary": "Request for urgent project status update due Friday.",
+        "type": "reminder"
+      }
+    },
+    {
+      "user_id": "user123",
+      "task_id": "b7309d5e-e5b7-4e0a-97df-367ace864635",
+      "platform": "whatsapp",
+      "task_summary": "Meeting request for tomorrow at 3 pm to discuss new features.",
+      "task_type": "meeting",
+      "scheduled_for": "2025-08-13T22:52:13.297439",
+      "status": "scheduled",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:52:13.297659",
+      "original_summary": {
+        "user_id": "user123",
+        "platform": "whatsapp",
+        "message_text": "Let's meet tomorrow at 3 pm to discuss the new features",
+        "timestamp": "2025-08-05T14:30:00Z",
+        "summary": "Meeting request for tomorrow at 3 pm to discuss new features.",
+        "type": "meeting"
+      }
+    }
+  ],
+  "user456": [
+    {
+      "user_id": "user456",
+      "task_id": "8292e61a-e88a-44a2-92db-c5d5872b9364",
+      "platform": "instagram",
+      "task_summary": "Positive feedback and request for follow-up scheduling.",
+      "task_type": "task",
+      "scheduled_for": null,
+      "status": "pending",
+      "priority": "medium",
+      "confidence": 0.8,
+      "created_at": "2025-08-12T22:52:13.303252",
+      "original_summary": {
+        "user_id": "user456",
+        "platform": "instagram",
+        "message_text": "Great work on the presentation! When can we schedule the follow-up?",
+        "timestamp": "2025-08-05T16:45:00Z",
+        "summary": "Positive feedback and request for follow-up scheduling.",
+        "type": "follow_up"
+      }
+    }
+  ]
+}

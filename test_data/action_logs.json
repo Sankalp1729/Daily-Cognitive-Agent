@@ -1,0 +1,1510 @@
+[
+  {
+    "timestamp": "2025-08-12T22:49:52.151141",
+    "user_id": "abc123",
+    "task_id": "5dfa8f3c-20eb-4bac-a9ea-f8debf71e7a4",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "abc123_5dfa8f3c-20eb-4bac-a9ea-f8debf71e7a4_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.157646",
+    "user_id": "abc123",
+    "task_id": "227c0097-7834-43d0-9a11-715ebd0ceb8a",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "abc123_227c0097-7834-43d0-9a11-715ebd0ceb8a_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.169125",
+    "user_id": "def456",
+    "task_id": "bc60085a-fe4c-4bcf-b548-8e2b975d45fd",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "def456_bc60085a-fe4c-4bcf-b548-8e2b975d45fd_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.186109",
+    "user_id": "abc123",
+    "task_id": "fdb536b6-da79-48a2-b7ff-c3bc45418f8f",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "abc123_fdb536b6-da79-48a2-b7ff-c3bc45418f8f_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.192564",
+    "user_id": "ghi789",
+    "task_id": "3e23235f-1107-4002-9fc6-da461522b09d",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "ghi789_3e23235f-1107-4002-9fc6-da461522b09d_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.207847",
+    "user_id": "abc123",
+    "task_id": "e554ae3f-4f35-4a07-8646-b3096e4f6ddb",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "abc123_e554ae3f-4f35-4a07-8646-b3096e4f6ddb_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.221875",
+    "user_id": "def456",
+    "task_id": "a45def99-6122-4876-b6ae-9058788081a6",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "def456_a45def99-6122-4876-b6ae-9058788081a6_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.237285",
+    "user_id": "jkl012",
+    "task_id": "102bbac8-5305-46a7-93c6-70bbad9f90e5",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "jkl012_102bbac8-5305-46a7-93c6-70bbad9f90e5_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.255563",
+    "user_id": "abc123",
+    "task_id": "5dfa8f3c-20eb-4bac-a9ea-f8debf71e7a4",
+    "action_type": "status_update",
+    "platform": "whatsapp",
+    "details": {
+      "old_status": "scheduled",
+      "new_status": "completed",
+      "completion_notes": "Meeting completed successfully"
+    },
+    "log_id": "abc123_5dfa8f3c-20eb-4bac-a9ea-f8debf71e7a4_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T22:49:52.459075",
+    "user_id": "test_user",
+    "task_id": "2dff8e50-ce02-495e-b106-76695c9cca8b",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2dff8e50-ce02-495e-b106-76695c9cca8b_20250812_224952"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.743270",
+    "user_id": "alice_work",
+    "task_id": "13b8d49d-aff8-4a45-a1ae-5e8a20230e30",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "alice_work_13b8d49d-aff8-4a45-a1ae-5e8a20230e30_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.760931",
+    "user_id": "bob_manager",
+    "task_id": "ee1ff891-f953-46bf-9f96-adfcee9ea3a8",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "bob_manager_ee1ff891-f953-46bf-9f96-adfcee9ea3a8_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.776206",
+    "user_id": "hr_department",
+    "task_id": "b150eb88-3cd5-48dd-a3ac-1a80633930bd",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "hr_department_b150eb88-3cd5-48dd-a3ac-1a80633930bd_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.791887",
+    "user_id": "tech_support",
+    "task_id": "47275b58-9d8d-4e07-854c-bbffe36d01aa",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "tech_support_47275b58-9d8d-4e07-854c-bbffe36d01aa_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.804585",
+    "user_id": "sarah_friend",
+    "task_id": "a499f2c5-393a-49ac-afcc-02b569d2d151",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "sarah_friend_a499f2c5-393a-49ac-afcc-02b569d2d151_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.816157",
+    "user_id": "mike_colleague",
+    "task_id": "2b4a4006-9ddc-4a66-b747-ac94fdc047cd",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "mike_colleague_2b4a4006-9ddc-4a66-b747-ac94fdc047cd_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.829468",
+    "user_id": "mom_family",
+    "task_id": "c3239df4-6095-4452-bdf6-30ae8c04081f",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "mom_family_c3239df4-6095-4452-bdf6-30ae8c04081f_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.889933",
+    "user_id": "john_project",
+    "task_id": "22d8587b-0174-403b-ae36-113ff657301e",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "john_project_22d8587b-0174-403b-ae36-113ff657301e_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.921084",
+    "user_id": "lisa_friend",
+    "task_id": "fa7cdf7a-41a8-4a3e-bfc3-e8cabe5e6654",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "lisa_friend_fa7cdf7a-41a8-4a3e-bfc3-e8cabe5e6654_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.941129",
+    "user_id": "fashion_influencer",
+    "task_id": "35b8f12e-355c-4289-9728-cd0211a4a059",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "fashion_influencer_35b8f12e-355c-4289-9728-cd0211a4a059_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.958512",
+    "user_id": "travel_blogger",
+    "task_id": "65c30189-bf67-48d8-a50b-6ffb134c4e25",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "travel_blogger_65c30189-bf67-48d8-a50b-6ffb134c4e25_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:28.987781",
+    "user_id": "food_photographer",
+    "task_id": "8c3073fe-b637-4411-82ea-14ba24f72958",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "food_photographer_8c3073fe-b637-4411-82ea-14ba24f72958_20250812_232428"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.003293",
+    "user_id": "fitness_trainer",
+    "task_id": "14cec68a-bf84-46b8-b85c-698aa59878be",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "fitness_trainer_14cec68a-bf84-46b8-b85c-698aa59878be_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.013151",
+    "user_id": "dev_team",
+    "task_id": "5c7c3ef6-9969-4a96-ba43-5db4a06fef04",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "dev_team_5c7c3ef6-9969-4a96-ba43-5db4a06fef04_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.025607",
+    "user_id": "product_manager",
+    "task_id": "5564d00a-abe0-4afb-b457-d56fdb2909cf",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "product_manager_5564d00a-abe0-4afb-b457-d56fdb2909cf_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.041444",
+    "user_id": "executive_team",
+    "task_id": "e8a8add3-c7cd-4e5c-9100-5b0b94bd7d65",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "executive_team_e8a8add3-c7cd-4e5c-9100-5b0b94bd7d65_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.059596",
+    "user_id": "hr_manager",
+    "task_id": "194705f3-372c-45e5-9928-b41694b169d0",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "hr_manager_194705f3-372c-45e5-9928-b41694b169d0_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.076653",
+    "user_id": "gaming_friend",
+    "task_id": "fc22ca75-2b40-4992-baf7-d902fba2067c",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "gaming_friend_fc22ca75-2b40-4992-baf7-d902fba2067c_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.097464",
+    "user_id": "moderator",
+    "task_id": "78352cc1-82ef-4bd8-b705-5e5908f21a99",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "moderator_78352cc1-82ef-4bd8-b705-5e5908f21a99_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.175109",
+    "user_id": "test_user_1",
+    "task_id": "c408d728-e1bd-40c9-b91b-84c8641b0e61",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_c408d728-e1bd-40c9-b91b-84c8641b0e61_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.192416",
+    "user_id": "test_user_2",
+    "task_id": "9861b3b1-adb4-4b0d-b303-e166397ecdaf",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_9861b3b1-adb4-4b0d-b303-e166397ecdaf_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.209608",
+    "user_id": "test_user_3",
+    "task_id": "a9e26806-3db4-41d6-bf9d-79c1c6bb8b59",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_a9e26806-3db4-41d6-bf9d-79c1c6bb8b59_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.491259",
+    "user_id": "test_user_email",
+    "task_id": "c41aeb82-79f4-4036-bdf2-0c4d7d7af271",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_c41aeb82-79f4-4036-bdf2-0c4d7d7af271_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.509667",
+    "user_id": "test_user_email",
+    "task_id": "43c7ceba-279c-4b63-a495-17d01c9f213d",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_43c7ceba-279c-4b63-a495-17d01c9f213d_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.532594",
+    "user_id": "test_user_email",
+    "task_id": "a8b1b731-f7fa-4cbd-8060-da1b562752de",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_a8b1b731-f7fa-4cbd-8060-da1b562752de_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.549274",
+    "user_id": "test_user_email",
+    "task_id": "87eba47e-a4ac-4a46-936a-fe8e9b18e8f1",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_87eba47e-a4ac-4a46-936a-fe8e9b18e8f1_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.609986",
+    "user_id": "test_user_email",
+    "task_id": "871ae532-e7a7-4b94-9d4b-26e4e5075a3d",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_871ae532-e7a7-4b94-9d4b-26e4e5075a3d_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.637520",
+    "user_id": "test_user_email",
+    "task_id": "d218fcfa-9bec-4fae-8b44-8230e03e1aa8",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_email_d218fcfa-9bec-4fae-8b44-8230e03e1aa8_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.655033",
+    "user_id": "test_user_whatsapp",
+    "task_id": "97a2ccda-1caa-4f60-b257-deb37cdfacc9",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_97a2ccda-1caa-4f60-b257-deb37cdfacc9_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.672540",
+    "user_id": "test_user_whatsapp",
+    "task_id": "e022cedc-eab5-46f3-8f04-b0bb7eb11443",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_e022cedc-eab5-46f3-8f04-b0bb7eb11443_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.686085",
+    "user_id": "test_user_whatsapp",
+    "task_id": "6c83f4f9-6117-4ef8-9b15-8ed22efad8d2",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_6c83f4f9-6117-4ef8-9b15-8ed22efad8d2_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.701997",
+    "user_id": "test_user_whatsapp",
+    "task_id": "4977c329-c0d4-4d53-b303-67824c077911",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_4977c329-c0d4-4d53-b303-67824c077911_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.711917",
+    "user_id": "test_user_whatsapp",
+    "task_id": "4eeb54f8-f6d5-4c18-9b86-036a48d5103b",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_4eeb54f8-f6d5-4c18-9b86-036a48d5103b_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.725980",
+    "user_id": "test_user_whatsapp",
+    "task_id": "d8dcb7a4-7670-4e08-ac0b-ea863e6497df",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_whatsapp_d8dcb7a4-7670-4e08-ac0b-ea863e6497df_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.747432",
+    "user_id": "test_user_instagram",
+    "task_id": "2a1ccdf8-8a71-4728-af1a-35492d616777",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_2a1ccdf8-8a71-4728-af1a-35492d616777_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.769394",
+    "user_id": "test_user_instagram",
+    "task_id": "6067b0fd-eb21-4cea-98c0-594a0861512f",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_6067b0fd-eb21-4cea-98c0-594a0861512f_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.787006",
+    "user_id": "test_user_instagram",
+    "task_id": "ea081df0-6260-440d-83dd-32bd99cc3459",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_ea081df0-6260-440d-83dd-32bd99cc3459_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.807196",
+    "user_id": "test_user_instagram",
+    "task_id": "6d128557-6c7d-4682-95ae-73861fb50d5e",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_6d128557-6c7d-4682-95ae-73861fb50d5e_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.832326",
+    "user_id": "test_user_instagram",
+    "task_id": "f050fbf7-1c4a-46b5-9d3e-9a0d25ea9431",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_f050fbf7-1c4a-46b5-9d3e-9a0d25ea9431_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.858019",
+    "user_id": "test_user_instagram",
+    "task_id": "c96dba14-fe54-4311-85a5-9ad18887cf11",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_instagram_c96dba14-fe54-4311-85a5-9ad18887cf11_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.880284",
+    "user_id": "test_user_slack",
+    "task_id": "4a357caf-b4d7-40b5-9f12-da00c4bac1ef",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_4a357caf-b4d7-40b5-9f12-da00c4bac1ef_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.920510",
+    "user_id": "test_user_slack",
+    "task_id": "212f7e9b-e224-4ecf-98ac-be6c83fd5750",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_212f7e9b-e224-4ecf-98ac-be6c83fd5750_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.946986",
+    "user_id": "test_user_slack",
+    "task_id": "733ad7b8-caab-4b96-8881-ecbee3fb0d1b",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_733ad7b8-caab-4b96-8881-ecbee3fb0d1b_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:29.973339",
+    "user_id": "test_user_slack",
+    "task_id": "1fa4f245-1cca-472d-8e53-d50faa8734f7",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_1fa4f245-1cca-472d-8e53-d50faa8734f7_20250812_232429"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.006953",
+    "user_id": "test_user_slack",
+    "task_id": "f7cb1e9e-10aa-4295-b40f-bdf8a3c3af99",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_f7cb1e9e-10aa-4295-b40f-bdf8a3c3af99_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.035314",
+    "user_id": "test_user_slack",
+    "task_id": "824f9dee-6838-4738-9a71-5f6780b16907",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_slack_824f9dee-6838-4738-9a71-5f6780b16907_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.055555",
+    "user_id": "test_user_teams",
+    "task_id": "a35ea3f8-1249-4a58-b441-a08540a60a9a",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_a35ea3f8-1249-4a58-b441-a08540a60a9a_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.086543",
+    "user_id": "test_user_teams",
+    "task_id": "c0cedc28-ae2e-4446-b963-a8d1799a9056",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_c0cedc28-ae2e-4446-b963-a8d1799a9056_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.108381",
+    "user_id": "test_user_teams",
+    "task_id": "e9470d07-ac44-4f24-abef-b73fa6653f55",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_e9470d07-ac44-4f24-abef-b73fa6653f55_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.130305",
+    "user_id": "test_user_teams",
+    "task_id": "d7bc6d47-f3e1-4ea2-9d2d-defb02a809f8",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_d7bc6d47-f3e1-4ea2-9d2d-defb02a809f8_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.156314",
+    "user_id": "test_user_teams",
+    "task_id": "1e61e44a-e902-4040-9c90-af64c2dd71b8",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_1e61e44a-e902-4040-9c90-af64c2dd71b8_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.174818",
+    "user_id": "test_user_teams",
+    "task_id": "4b9b3ea5-760f-48c4-a1fb-6878ab503b93",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_teams_4b9b3ea5-760f-48c4-a1fb-6878ab503b93_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.200266",
+    "user_id": "test_user_discord",
+    "task_id": "09170ea3-cd00-415c-a34a-c9cb4c9da3e6",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_09170ea3-cd00-415c-a34a-c9cb4c9da3e6_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.221271",
+    "user_id": "test_user_discord",
+    "task_id": "1c18e20e-4417-4cff-87a4-13438a6e6d35",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_1c18e20e-4417-4cff-87a4-13438a6e6d35_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.243304",
+    "user_id": "test_user_discord",
+    "task_id": "57ea0641-bb67-4495-bf03-24894d1b7859",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_57ea0641-bb67-4495-bf03-24894d1b7859_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.273602",
+    "user_id": "test_user_discord",
+    "task_id": "3f641a19-3aa2-4711-a3fa-2ed9c4a023e8",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "task",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_3f641a19-3aa2-4711-a3fa-2ed9c4a023e8_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.300538",
+    "user_id": "test_user_discord",
+    "task_id": "389b3576-5b38-45e0-91f3-552d651ee55e",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_389b3576-5b38-45e0-91f3-552d651ee55e_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.315791",
+    "user_id": "test_user_discord",
+    "task_id": "31537322-2bc8-4441-b839-301c14a68820",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_discord_31537322-2bc8-4441-b839-301c14a68820_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.385290",
+    "user_id": "alice_work",
+    "task_id": "4f1ef37a-4365-4d69-8dbc-2438990c296d",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "alice_work_4f1ef37a-4365-4d69-8dbc-2438990c296d_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.413792",
+    "user_id": "bob_manager",
+    "task_id": "cce82b9c-c9b6-4494-8c46-8842bdf5f990",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "bob_manager_cce82b9c-c9b6-4494-8c46-8842bdf5f990_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.446362",
+    "user_id": "hr_department",
+    "task_id": "02472d7c-9d34-4ef2-ab1d-318ed428df4c",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "hr_department_02472d7c-9d34-4ef2-ab1d-318ed428df4c_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.485902",
+    "user_id": "tech_support",
+    "task_id": "d0a785b7-5cea-43a4-be2a-e44fe1c84af4",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "tech_support_d0a785b7-5cea-43a4-be2a-e44fe1c84af4_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.509243",
+    "user_id": "sarah_friend",
+    "task_id": "6263b4ac-a156-49f3-bdc2-fe31b454c862",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "sarah_friend_6263b4ac-a156-49f3-bdc2-fe31b454c862_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.531676",
+    "user_id": "mike_colleague",
+    "task_id": "c1a44895-4dee-43e2-a1a6-98fa7e132d1b",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "mike_colleague_c1a44895-4dee-43e2-a1a6-98fa7e132d1b_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.554278",
+    "user_id": "mom_family",
+    "task_id": "cfa77ca3-7cf5-4e23-b134-5115a26a6e11",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "mom_family_cfa77ca3-7cf5-4e23-b134-5115a26a6e11_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.573771",
+    "user_id": "john_project",
+    "task_id": "b46a0f6b-b0ca-454b-8115-d3f545a7c717",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "john_project_b46a0f6b-b0ca-454b-8115-d3f545a7c717_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.592888",
+    "user_id": "lisa_friend",
+    "task_id": "84b62cd0-9cf2-4ad6-a4e9-3277ec6a831a",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "lisa_friend_84b62cd0-9cf2-4ad6-a4e9-3277ec6a831a_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.620536",
+    "user_id": "fashion_influencer",
+    "task_id": "d488b1b9-146c-4e8b-aa95-b13c57ee943b",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "fashion_influencer_d488b1b9-146c-4e8b-aa95-b13c57ee943b_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.645905",
+    "user_id": "travel_blogger",
+    "task_id": "42af7f49-cd09-445d-bdc9-e292defb0ee9",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "travel_blogger_42af7f49-cd09-445d-bdc9-e292defb0ee9_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.668898",
+    "user_id": "food_photographer",
+    "task_id": "349a3cbe-dd28-41c7-ac53-4fb05882e1a2",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "food_photographer_349a3cbe-dd28-41c7-ac53-4fb05882e1a2_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.685763",
+    "user_id": "fitness_trainer",
+    "task_id": "cdbd7384-de5d-46de-8251-0c3865c74c58",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "fitness_trainer_cdbd7384-de5d-46de-8251-0c3865c74c58_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.710626",
+    "user_id": "dev_team",
+    "task_id": "0861f1aa-47fb-4d1c-8a58-50344660e459",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "dev_team_0861f1aa-47fb-4d1c-8a58-50344660e459_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.737040",
+    "user_id": "product_manager",
+    "task_id": "283091c6-5d91-40fc-843f-88eac3983583",
+    "action_type": "task_created",
+    "platform": "slack",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "product_manager_283091c6-5d91-40fc-843f-88eac3983583_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.771473",
+    "user_id": "executive_team",
+    "task_id": "8a804374-b36c-4b2a-aaf2-9921e8609945",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "executive_team_8a804374-b36c-4b2a-aaf2-9921e8609945_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.790552",
+    "user_id": "hr_manager",
+    "task_id": "608ca288-9e80-4b49-bd45-0110a1c0428b",
+    "action_type": "task_created",
+    "platform": "teams",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "hr_manager_608ca288-9e80-4b49-bd45-0110a1c0428b_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.808993",
+    "user_id": "gaming_friend",
+    "task_id": "25f8199a-9edd-4625-b68d-04dfc966c0e0",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "gaming_friend_25f8199a-9edd-4625-b68d-04dfc966c0e0_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:24:30.830375",
+    "user_id": "moderator",
+    "task_id": "6f087b60-1c8c-4eea-80a9-f1bd1dd4418c",
+    "action_type": "task_created",
+    "platform": "discord",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "moderator_6f087b60-1c8c-4eea-80a9-f1bd1dd4418c_20250812_232430"
+  },
+  {
+    "timestamp": "2025-08-12T23:40:51.702301",
+    "user_id": "test_user_1",
+    "task_id": "4f09ff1d-b677-47b9-929e-423e739f1710",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_4f09ff1d-b677-47b9-929e-423e739f1710_20250812_234051"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:34.179376",
+    "user_id": "test_user",
+    "task_id": "a9c757c6-8342-4c29-8448-b9c83a7d6ad4",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_a9c757c6-8342-4c29-8448-b9c83a7d6ad4_20250812_234234"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.070879",
+    "user_id": "test_user_1",
+    "task_id": "bace3823-5df7-4969-8445-9f103c7b98cd",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_bace3823-5df7-4969-8445-9f103c7b98cd_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.085425",
+    "user_id": "test_user_1",
+    "task_id": "349e7c4b-3c8d-4091-bf0f-4918c55d38d0",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_349e7c4b-3c8d-4091-bf0f-4918c55d38d0_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.113242",
+    "user_id": "test_user_2",
+    "task_id": "4a76a6b7-b745-4cb9-bd0b-27cf0e48031b",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_4a76a6b7-b745-4cb9-bd0b-27cf0e48031b_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.143881",
+    "user_id": "test_user_1",
+    "task_id": "fc8b9852-2091-4330-93a8-2af6737cf77d",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_fc8b9852-2091-4330-93a8-2af6737cf77d_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.165243",
+    "user_id": "test_user_1",
+    "task_id": "92eaee7f-8e53-4220-aa5b-5baf5431ecf5",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_92eaee7f-8e53-4220-aa5b-5baf5431ecf5_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.207467",
+    "user_id": "test_user_3",
+    "task_id": "cfa0d618-b488-49af-8258-e727226253a2",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_cfa0d618-b488-49af-8258-e727226253a2_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.227050",
+    "user_id": "test_user_2",
+    "task_id": "8c271a34-ee07-467a-86ad-9db38054a527",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_8c271a34-ee07-467a-86ad-9db38054a527_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.249318",
+    "user_id": "test_user_1",
+    "task_id": "1620e064-d70f-484b-8087-034e23792b72",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_1620e064-d70f-484b-8087-034e23792b72_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:39.334438",
+    "user_id": "test_user_3",
+    "task_id": "1bd4b267-1e20-45e1-b9c5-221120b6e543",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_1bd4b267-1e20-45e1-b9c5-221120b6e543_20250812_234239"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:46.945063",
+    "user_id": "test_user_1",
+    "task_id": "6b892d96-6240-40e8-bdd5-54e882677933",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_6b892d96-6240-40e8-bdd5-54e882677933_20250812_234246"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:46.966576",
+    "user_id": "test_user_1",
+    "task_id": "744c663c-bb34-4973-ab81-de0dec22bd03",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_744c663c-bb34-4973-ab81-de0dec22bd03_20250812_234246"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:46.996658",
+    "user_id": "test_user_2",
+    "task_id": "d4be02fb-b343-4f93-9689-3bf7bd354f5f",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_d4be02fb-b343-4f93-9689-3bf7bd354f5f_20250812_234246"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.021448",
+    "user_id": "test_user_1",
+    "task_id": "ce7991f7-ed46-4d15-b62f-b6a3f971e0f1",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_ce7991f7-ed46-4d15-b62f-b6a3f971e0f1_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.043629",
+    "user_id": "test_user_1",
+    "task_id": "c21ebc5b-3b5f-4ace-87be-725a8f48d214",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_c21ebc5b-3b5f-4ace-87be-725a8f48d214_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.073836",
+    "user_id": "test_user_3",
+    "task_id": "f1f2e20f-6df0-4ded-afac-24cf84b483f8",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_f1f2e20f-6df0-4ded-afac-24cf84b483f8_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.107608",
+    "user_id": "test_user_2",
+    "task_id": "4d144f83-ed13-4781-954c-f6ab2ec98138",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_4d144f83-ed13-4781-954c-f6ab2ec98138_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.146980",
+    "user_id": "test_user_1",
+    "task_id": "cd0449e2-61cc-4754-b820-c380ef162929",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_cd0449e2-61cc-4754-b820-c380ef162929_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:42:47.176307",
+    "user_id": "test_user_3",
+    "task_id": "87c016c8-e45b-4d18-9763-7149154bb578",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_87c016c8-e45b-4d18-9763-7149154bb578_20250812_234247"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:40.916067",
+    "user_id": "test_user_1",
+    "task_id": "8b076357-f3ee-4b14-a039-19150589ef4d",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_8b076357-f3ee-4b14-a039-19150589ef4d_20250812_234340"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:40.945913",
+    "user_id": "test_user_1",
+    "task_id": "ce2325a3-ada4-4550-9807-b2b2971fa938",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_ce2325a3-ada4-4550-9807-b2b2971fa938_20250812_234340"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:40.973285",
+    "user_id": "test_user_2",
+    "task_id": "b247dcc9-ac9c-45df-8d0c-df16b5608ed9",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_b247dcc9-ac9c-45df-8d0c-df16b5608ed9_20250812_234340"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.006516",
+    "user_id": "test_user_1",
+    "task_id": "0ade81f6-cef5-4b09-982d-5d0dd963c4de",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_0ade81f6-cef5-4b09-982d-5d0dd963c4de_20250812_234341"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.031629",
+    "user_id": "test_user_1",
+    "task_id": "4f39ceca-d99f-4b52-9b87-c602eec14d96",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_4f39ceca-d99f-4b52-9b87-c602eec14d96_20250812_234341"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.061163",
+    "user_id": "test_user_3",
+    "task_id": "86d2810f-0597-43a7-81c5-4c0097a50337",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_86d2810f-0597-43a7-81c5-4c0097a50337_20250812_234341"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.094375",
+    "user_id": "test_user_2",
+    "task_id": "b0f2339b-bb6f-4836-a739-2869ba021bad",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "task",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_2_b0f2339b-bb6f-4836-a739-2869ba021bad_20250812_234341"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.129545",
+    "user_id": "test_user_1",
+    "task_id": "2a05ef61-cae1-4193-baad-410bcc974219",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_1_2a05ef61-cae1-4193-baad-410bcc974219_20250812_234341"
+  },
+  {
+    "timestamp": "2025-08-12T23:43:41.166324",
+    "user_id": "test_user_3",
+    "task_id": "1a0f084d-79f7-42d7-a3ea-09ac760bd2e1",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "general",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "test_user_3_1a0f084d-79f7-42d7-a3ea-09ac760bd2e1_20250812_234341"
+  }
+]

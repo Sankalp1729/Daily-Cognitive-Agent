@@ -1,0 +1,171 @@
+[
+  {
+    "timestamp": "2025-08-12T23:00:38.967846",
+    "user_id": "demo_user",
+    "task_id": "2f575b90-1ff3-47a5-ab0a-6a98a945c309",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user_2f575b90-1ff3-47a5-ab0a-6a98a945c309_20250812_230038"
+  },
+  {
+    "timestamp": "2025-08-12T23:00:38.975129",
+    "user_id": "demo_user",
+    "task_id": "13793561-ff9e-4f6a-866c-70c9bfe3121f",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user_13793561-ff9e-4f6a-866c-70c9bfe3121f_20250812_230038"
+  },
+  {
+    "timestamp": "2025-08-12T23:00:38.979559",
+    "user_id": "demo_user2",
+    "task_id": "4ef0cebc-b4bb-4b23-8098-4c020d110814",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user2_4ef0cebc-b4bb-4b23-8098-4c020d110814_20250812_230038"
+  },
+  {
+    "timestamp": "2025-08-12T23:00:55.921940",
+    "user_id": "demo_user2",
+    "task_id": "4ef0cebc-b4bb-4b23-8098-4c020d110814",
+    "action_type": "status_update",
+    "platform": "instagram",
+    "details": {
+      "old_status": "pending",
+      "new_status": "completed",
+      "completion_notes": "Completed via dashboard"
+    },
+    "log_id": "demo_user2_4ef0cebc-b4bb-4b23-8098-4c020d110814_20250812_230055"
+  },
+  {
+    "timestamp": "2025-08-12T23:01:05.972310",
+    "user_id": "demo_user",
+    "task_id": "b7cb73fa-18f6-491c-ac76-5a3b219acb27",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "meeting",
+      "scheduled": true,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user_b7cb73fa-18f6-491c-ac76-5a3b219acb27_20250812_230105"
+  },
+  {
+    "timestamp": "2025-08-12T23:01:05.978294",
+    "user_id": "demo_user",
+    "task_id": "de60acab-cb09-447a-b196-a482191ddc0b",
+    "action_type": "task_created",
+    "platform": "email",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user_de60acab-cb09-447a-b196-a482191ddc0b_20250812_230105"
+  },
+  {
+    "timestamp": "2025-08-12T23:01:05.984037",
+    "user_id": "demo_user2",
+    "task_id": "d0fb6df1-04c9-466f-9b58-a47630072d42",
+    "action_type": "task_created",
+    "platform": "instagram",
+    "details": {
+      "task_type": "follow_up",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "demo_user2_d0fb6df1-04c9-466f-9b58-a47630072d42_20250812_230105"
+  },
+  {
+    "timestamp": "2025-08-12T23:05:50.539191",
+    "user_id": "demo_user",
+    "task_id": "2f575b90-1ff3-47a5-ab0a-6a98a945c309",
+    "action_type": "status_update",
+    "platform": "whatsapp",
+    "details": {
+      "old_status": "scheduled",
+      "new_status": "completed",
+      "completion_notes": "Completed via dashboard"
+    },
+    "log_id": "demo_user_2f575b90-1ff3-47a5-ab0a-6a98a945c309_20250812_230550"
+  },
+  {
+    "timestamp": "2025-08-12T23:06:26.431170",
+    "user_id": "user123",
+    "task_id": "94008476-9c20-4563-b52e-5fa55da773a0",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "user123_94008476-9c20-4563-b52e-5fa55da773a0_20250812_230626"
+  },
+  {
+    "timestamp": "2025-08-12T23:06:31.128437",
+    "user_id": "user123",
+    "task_id": "8c079a0f-2283-471f-a099-44c007dbe555",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "user123_8c079a0f-2283-471f-a099-44c007dbe555_20250812_230631"
+  },
+  {
+    "timestamp": "2025-08-12T23:06:32.659653",
+    "user_id": "user123",
+    "task_id": "282333e1-2701-4aac-9c74-3655655328b7",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "user123_282333e1-2701-4aac-9c74-3655655328b7_20250812_230632"
+  },
+  {
+    "timestamp": "2025-08-12T23:06:33.992533",
+    "user_id": "user123",
+    "task_id": "52eb9317-5462-4aa1-9407-deefc819be14",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "user123_52eb9317-5462-4aa1-9407-deefc819be14_20250812_230633"
+  },
+  {
+    "timestamp": "2025-08-12T23:06:41.339622",
+    "user_id": "user123",
+    "task_id": "53bf4246-663a-4210-91f4-d0a14013fcaf",
+    "action_type": "task_created",
+    "platform": "whatsapp",
+    "details": {
+      "task_type": "reminder",
+      "scheduled": false,
+      "confidence": 0.8
+    },
+    "log_id": "user123_53bf4246-663a-4210-91f4-d0a14013fcaf_20250812_230641"
+  }
+]

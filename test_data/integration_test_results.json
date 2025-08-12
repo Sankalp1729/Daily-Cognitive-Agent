@@ -1,0 +1,424 @@
+{
+  "test_start": "2025-08-12T23:43:40.902612",
+  "total_scenarios": 9,
+  "passed": 4,
+  "failed": 5,
+  "platform_tests": {
+    "email": {
+      "scenarios": 3,
+      "passed": 1,
+      "failed": 2
+    },
+    "whatsapp": {
+      "scenarios": 3,
+      "passed": 2,
+      "failed": 1
+    },
+    "instagram": {
+      "scenarios": 3,
+      "passed": 1,
+      "failed": 2
+    }
+  },
+  "workflow_tests": {
+    "queue_creation": {
+      "passed": 3,
+      "failed": 0
+    },
+    "scheduling": {
+      "passed": 1,
+      "failed": 0
+    },
+    "classification": {
+      "passed": 1,
+      "failed": 0
+    },
+    "context_tracking": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "detailed_results": [
+    {
+      "scenario": {
+        "name": "Urgent Email with Deadline",
+        "platform": "email",
+        "data": {
+          "user_id": "test_user_1",
+          "platform": "email",
+          "message_text": "Subject: URGENT: Quarterly Report Due Friday\n\nHi team,\n\nThis is critical - the quarterly report must be submitted by Friday 5 PM. The board meeting is next week and we need this ready.\n\nPlease prioritize this above all other tasks.\n\nBest regards,\nManager",
+          "timestamp": "2025-08-12T22:43:40.903724",
+          "summary": "Urgent email requiring quarterly report submission by Friday 5 PM for board meeting",
+          "type": "task"
+        },
+        "expected": {
+          "task_type": "task",
+          "priority": "high",
+          "requires_scheduling": true
+        }
+      },
+      "result": "Task type mismatch: expected task, got meeting",
+      "status": "failed"
+    },
+    {
+      "scenario": {
+        "name": "Meeting Request Email",
+        "platform": "email",
+        "data": {
+          "user_id": "test_user_1",
+          "platform": "email",
+          "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nPlease let me know what works best for you.\n\nThanks!",
+          "timestamp": "2025-08-12T23:43:40.903724",
+          "summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+          "type": "meeting"
+        },
+        "expected": {
+          "task_type": "meeting",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": {
+        "success": true,
+        "task_id": "ce2325a3-ada4-4550-9807-b2b2971fa938",
+        "task_entry": {
+          "user_id": "test_user_1",
+          "task_id": "ce2325a3-ada4-4550-9807-b2b2971fa938",
+          "platform": "email",
+          "task_summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+          "task_type": "meeting",
+          "scheduled_for": "2025-08-13T23:43:40.930326",
+          "status": "scheduled",
+          "priority": "medium",
+          "confidence": 0.8,
+          "created_at": "2025-08-12T23:43:40.932526",
+          "original_summary": {
+            "user_id": "test_user_1",
+            "platform": "email",
+            "message_text": "Subject: Meeting Request: Project Review\n\nHello,\n\nCan we schedule a meeting to review the project progress? I'm available tomorrow between 2-4 PM or Thursday morning.\n\nPlease let me know what works best for you.\n\nThanks!",
+            "timestamp": "2025-08-12T23:43:40.903724",
+            "summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+            "type": "meeting"
+          }
+        },
+        "context_update": {
+          "user_id": "test_user_1",
+          "message_count": 15
+        },
+        "classification": {
+          "task_type": "meeting",
+          "task_summary": "Meeting request for project review tomorrow 2-4 PM or Thursday morning",
+          "priority": "medium",
+          "confidence": 0.8,
+          "requires_scheduling": true,
+          "suggested_time": "2025-08-13T23:43:40.930326"
+        },
+        "action_log": {
+          "timestamp": "2025-08-12T23:43:40.945913",
+          "user_id": "test_user_1",
+          "task_id": "ce2325a3-ada4-4550-9807-b2b2971fa938",
+          "action_type": "task_created",
+          "platform": "email",
+          "details": {
+            "task_type": "meeting",
+            "scheduled": true,
+            "confidence": 0.8
+          },
+          "log_id": "test_user_1_ce2325a3-ada4-4550-9807-b2b2971fa938_20250812_234340"
+        }
+      },
+      "status": "passed"
+    },
+    {
+      "scenario": {
+        "name": "Follow-up Email",
+        "platform": "email",
+        "data": {
+          "user_id": "test_user_2",
+          "platform": "email",
+          "message_text": "Subject: Invoice #12345 Payment Status\n\nHi,\n\nI'm following up on invoice #12345 which was due last week. Could you please confirm when payment will be processed?\n\nThis is important for our records.\n\nRegards,\nAccounts Team",
+          "timestamp": "2025-08-13T00:13:40.903724",
+          "summary": "Follow-up on overdue invoice #12345 payment status",
+          "type": "follow_up"
+        },
+        "expected": {
+          "task_type": "follow_up",
+          "priority": "medium",
+          "requires_scheduling": false
+        }
+      },
+      "result": "Task type mismatch: expected follow_up, got reminder",
+      "status": "failed"
+    },
+    {
+      "scenario": {
+        "name": "WhatsApp Reminder",
+        "platform": "whatsapp",
+        "data": {
+          "user_id": "test_user_1",
+          "platform": "whatsapp",
+          "message_text": "Hey! Can you call the client at 3 PM today? They're expecting your call about the proposal. Don't forget!",
+          "timestamp": "2025-08-12T22:58:40.903724",
+          "summary": "Reminder to call client at 3 PM today about proposal",
+          "type": "reminder"
+        },
+        "expected": {
+          "task_type": "reminder",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": "Task type mismatch: expected reminder, got meeting",
+      "status": "failed"
+    },
+    {
+      "scenario": {
+        "name": "WhatsApp Meeting Confirmation",
+        "platform": "whatsapp",
+        "data": {
+          "user_id": "test_user_1",
+          "platform": "whatsapp",
+          "message_text": "Meeting tomorrow at 4 PM to finalize the presentation slides. Don't forget to bring your laptop! Room 302.",
+          "timestamp": "2025-08-12T23:13:40.903724",
+          "summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+          "type": "meeting"
+        },
+        "expected": {
+          "task_type": "meeting",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": {
+        "success": true,
+        "task_id": "4f39ceca-d99f-4b52-9b87-c602eec14d96",
+        "task_entry": {
+          "user_id": "test_user_1",
+          "task_id": "4f39ceca-d99f-4b52-9b87-c602eec14d96",
+          "platform": "whatsapp",
+          "task_summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+          "task_type": "meeting",
+          "scheduled_for": "2025-08-13T23:43:41.021949",
+          "status": "scheduled",
+          "priority": "medium",
+          "confidence": 0.8,
+          "created_at": "2025-08-12T23:43:41.022150",
+          "original_summary": {
+            "user_id": "test_user_1",
+            "platform": "whatsapp",
+            "message_text": "Meeting tomorrow at 4 PM to finalize the presentation slides. Don't forget to bring your laptop! Room 302.",
+            "timestamp": "2025-08-12T23:13:40.903724",
+            "summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+            "type": "meeting"
+          }
+        },
+        "context_update": {
+          "user_id": "test_user_1",
+          "message_count": 17
+        },
+        "classification": {
+          "task_type": "meeting",
+          "task_summary": "Meeting scheduled for tomorrow 4 PM to finalize presentation slides in Room 302",
+          "priority": "medium",
+          "confidence": 0.8,
+          "requires_scheduling": true,
+          "suggested_time": "2025-08-13T23:43:41.021949"
+        },
+        "action_log": {
+          "timestamp": "2025-08-12T23:43:41.031629",
+          "user_id": "test_user_1",
+          "task_id": "4f39ceca-d99f-4b52-9b87-c602eec14d96",
+          "action_type": "task_created",
+          "platform": "whatsapp",
+          "details": {
+            "task_type": "meeting",
+            "scheduled": true,
+            "confidence": 0.8
+          },
+          "log_id": "test_user_1_4f39ceca-d99f-4b52-9b87-c602eec14d96_20250812_234341"
+        }
+      },
+      "status": "passed"
+    },
+    {
+      "scenario": {
+        "name": "WhatsApp Task Assignment",
+        "platform": "whatsapp",
+        "data": {
+          "user_id": "test_user_3",
+          "platform": "whatsapp",
+          "message_text": "I need you to create a budget spreadsheet for the new project. Can you have it ready by Friday? It's for the client presentation.",
+          "timestamp": "2025-08-12T23:28:40.903724",
+          "summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+          "type": "task"
+        },
+        "expected": {
+          "task_type": "task",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": {
+        "success": true,
+        "task_id": "86d2810f-0597-43a7-81c5-4c0097a50337",
+        "task_entry": {
+          "user_id": "test_user_3",
+          "task_id": "86d2810f-0597-43a7-81c5-4c0097a50337",
+          "platform": "whatsapp",
+          "task_summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+          "task_type": "task",
+          "scheduled_for": null,
+          "status": "pending",
+          "priority": "medium",
+          "confidence": 0.8,
+          "created_at": "2025-08-12T23:43:41.045802",
+          "original_summary": {
+            "user_id": "test_user_3",
+            "platform": "whatsapp",
+            "message_text": "I need you to create a budget spreadsheet for the new project. Can you have it ready by Friday? It's for the client presentation.",
+            "timestamp": "2025-08-12T23:28:40.903724",
+            "summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+            "type": "task"
+          }
+        },
+        "context_update": {
+          "user_id": "test_user_3",
+          "message_count": 6
+        },
+        "classification": {
+          "task_type": "task",
+          "task_summary": "Request to create budget spreadsheet for new project by Friday for client presentation",
+          "priority": "medium",
+          "confidence": 0.8,
+          "requires_scheduling": false,
+          "suggested_time": null
+        },
+        "action_log": {
+          "timestamp": "2025-08-12T23:43:41.061163",
+          "user_id": "test_user_3",
+          "task_id": "86d2810f-0597-43a7-81c5-4c0097a50337",
+          "action_type": "task_created",
+          "platform": "whatsapp",
+          "details": {
+            "task_type": "task",
+            "scheduled": false,
+            "confidence": 0.8
+          },
+          "log_id": "test_user_3_86d2810f-0597-43a7-81c5-4c0097a50337_20250812_234341"
+        }
+      },
+      "status": "passed"
+    },
+    {
+      "scenario": {
+        "name": "Instagram Feedback and Meeting Request",
+        "platform": "instagram",
+        "data": {
+          "user_id": "test_user_2",
+          "platform": "instagram",
+          "message_text": "Great work on the design! When can we schedule the next review session? The client loved the concept.",
+          "timestamp": "2025-08-12T22:43:40.903724",
+          "summary": "Positive feedback on design and request for next review session",
+          "type": "meeting"
+        },
+        "expected": {
+          "task_type": "meeting",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": "Task type mismatch: expected meeting, got task",
+      "status": "failed"
+    },
+    {
+      "scenario": {
+        "name": "Instagram Social Media Reminder",
+        "platform": "instagram",
+        "data": {
+          "user_id": "test_user_1",
+          "platform": "instagram",
+          "message_text": "Don't forget to post the weekly update on our social media accounts! It's due today.",
+          "timestamp": "2025-08-12T23:23:40.903724",
+          "summary": "Reminder to post weekly update on social media accounts today",
+          "type": "reminder"
+        },
+        "expected": {
+          "task_type": "reminder",
+          "priority": "medium",
+          "requires_scheduling": true
+        }
+      },
+      "result": {
+        "success": true,
+        "task_id": "2a05ef61-cae1-4193-baad-410bcc974219",
+        "task_entry": {
+          "user_id": "test_user_1",
+          "task_id": "2a05ef61-cae1-4193-baad-410bcc974219",
+          "platform": "instagram",
+          "task_summary": "Reminder to post weekly update on social media accounts today",
+          "task_type": "reminder",
+          "scheduled_for": "2025-08-13T01:43:41.109796",
+          "status": "scheduled",
+          "priority": "medium",
+          "confidence": 0.8,
+          "created_at": "2025-08-12T23:43:41.109753",
+          "original_summary": {
+            "user_id": "test_user_1",
+            "platform": "instagram",
+            "message_text": "Don't forget to post the weekly update on our social media accounts! It's due today.",
+            "timestamp": "2025-08-12T23:23:40.903724",
+            "summary": "Reminder to post weekly update on social media accounts today",
+            "type": "reminder"
+          }
+        },
+        "context_update": {
+          "user_id": "test_user_1",
+          "message_count": 18
+        },
+        "classification": {
+          "task_type": "reminder",
+          "task_summary": "Reminder to post weekly update on social media accounts today",
+          "priority": "medium",
+          "confidence": 0.8,
+          "requires_scheduling": true,
+          "suggested_time": null
+        },
+        "action_log": {
+          "timestamp": "2025-08-12T23:43:41.129545",
+          "user_id": "test_user_1",
+          "task_id": "2a05ef61-cae1-4193-baad-410bcc974219",
+          "action_type": "task_created",
+          "platform": "instagram",
+          "details": {
+            "task_type": "reminder",
+            "scheduled": true,
+            "confidence": 0.8
+          },
+          "log_id": "test_user_1_2a05ef61-cae1-4193-baad-410bcc974219_20250812_234341"
+        }
+      },
+      "status": "passed"
+    },
+    {
+      "scenario": {
+        "name": "Instagram Campaign Follow-up",
+        "platform": "instagram",
+        "data": {
+          "user_id": "test_user_3",
+          "platform": "instagram",
+          "message_text": "How's the campaign going? Any updates on the performance metrics? Need to report to management.",
+          "timestamp": "2025-08-12T23:33:40.903724",
+          "summary": "Inquiry about campaign performance and metrics updates for management report",
+          "type": "follow_up"
+        },
+        "expected": {
+          "task_type": "follow_up",
+          "priority": "medium",
+          "requires_scheduling": false
+        }
+      },
+      "result": "Task type mismatch: expected follow_up, got general",
+      "status": "failed"
+    }
+  ]
+}
